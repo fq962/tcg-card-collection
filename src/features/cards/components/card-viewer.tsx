@@ -43,8 +43,7 @@ export function CardViewer({ card, onClose }: { card: Card | null; onClose: () =
 
           <div className="flex w-full max-w-sm flex-col items-center gap-1 rounded-xl bg-background/90 px-4 py-3 text-center">
             <CardName card={card} />
-            {card.localName && <p className="text-sm text-foreground/50">{card.localName}</p>}
-            <p className="text-foreground/70">
+            <p className="text-sm text-foreground/70">
               {formatSetName(card.set)} · #{card.number}
             </p>
             <RarityBadge card={card} />

@@ -5,15 +5,15 @@
  * Los nombres en inglés de los Pokémon se resuelven con PokeAPI vía dexId.
  *
  * Uso:
- *   node scripts/sync-tcgdex-set.mjs <serie> <setId> <salida.json>
+ *   node scripts/sync-tcgdex-set.mjs <serie> <setId> <salida.json> [nombres.json]
  *   node scripts/sync-tcgdex-set.mjs M M5 src/features/cards/data/sets/m5.json
  *
  * Los archivos .ts de TCGdex se leen como TEXTO (regex); nunca se ejecutan.
  */
-import { mkdir, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { dirname } from "node:path";
 
-const [serie, setId, outPath] = process.argv.slice(2);
+const [serie, setId, outPath, namesPath] = process.argv.slice(2);
 if (!serie || !setId || !outPath) {
   console.error("Uso: node scripts/sync-tcgdex-set.mjs <serie> <setId> <salida.json>");
   process.exit(1);
@@ -100,6 +100,9 @@ function englishName(card, species) {
   return /[぀-ヿ一-龯]/.test(name) ? undefined : name;
 }
 
+/** Traducciones manuales japonés → inglés (Entrenadores, Energías…). */
+const nameOverrides = namesPath ? JSON.parse(await readFile(namesPath, "utf8")) : {};
+
 console.log(`→ Descargando lista de ${serie}/${setId}…`);
 const [setSrc, files] = await Promise.all([
   get(`${RAW}/${setId}.ts`),
@@ -126,7 +129,7 @@ const species = await speciesNames(parsed.flatMap((c) => c.dexId));
 const cards = parsed.map((c) => ({
   localId: c.localId,
   number: `${c.localId.padStart(3, "0")}/${String(official).padStart(3, "0")}`,
-  name: englishName(c, species) ?? c.nameJa,
+  name: nameOverrides[c.nameJa] ?? englishName(c, species) ?? c.nameJa,
   nameJa: c.nameJa,
   category: c.category,
   rarity: c.rarity,

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Section } from "@/components/ui/section";
-import { CardGrid } from "@/features/cards/components/card-grid";
+import { CardCollection } from "@/features/cards/components/card-collection";
 import { getCustomFolderIds, getFolderById } from "@/features/folders/services/get-folders";
 
 export async function generateStaticParams() {
@@ -19,12 +19,12 @@ export default async function FolderDetailPage({
 
   return (
     <div className="flex flex-col gap-6">
-      <Link href="/" className="text-foreground/60 hover:text-foreground">
+      <Link href="/" className="text-sm text-foreground/60 hover:text-foreground">
         ← Volver
       </Link>
       <Section title={folder.name} count={cards.length}>
         {cards.length > 0 ? (
-          <CardGrid cards={cards} />
+          <CardCollection cards={cards} />
         ) : (
           <p className="text-foreground/60">Este folder está vacío.</p>
         )}

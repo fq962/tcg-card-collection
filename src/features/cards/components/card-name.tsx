@@ -8,7 +8,7 @@ import { nameEffect } from "../utils/rarity-style";
 export function CardName({ card }: { card: Card }) {
   return (
     <h3
-      className="card-name text-lg font-semibold leading-tight"
+      className="card-name text-xl font-semibold leading-tight"
       data-effect={nameEffect(card.rarity)}
       data-type={card.types?.[0] ?? "trainer"}
     >

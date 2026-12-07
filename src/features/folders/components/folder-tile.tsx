@@ -27,7 +27,7 @@ export function FolderTile({ folder }: { folder: FolderSummary }) {
       </span>
       <div>
         <h3 className="font-semibold">{folder.name}</h3>
-        <p className="text-sm text-foreground/60">
+        <p className="text-xs text-foreground/60">
           {folder.cardCount}{" "}
           {folder.cardCount === 1 ? "carta" : "cartas"}
         </p>

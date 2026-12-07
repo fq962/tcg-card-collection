@@ -12,7 +12,7 @@ export function Section({
       <div className="flex items-baseline gap-2">
         <h2 className="text-sm sm:text-base">{title}</h2>
         {count !== undefined && (
-          <span className="text-sm text-foreground/50">{count}</span>
+          <span className="text-xs text-foreground/50">{count}</span>
         )}
       </div>
       {children}

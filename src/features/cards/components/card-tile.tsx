@@ -23,13 +23,12 @@ export function CardTile({ card, onSelect }: { card: Card; onSelect?: () => void
         <CardImage sources={card.images} alt={card.name} />
       </button>
 
-      <div className="flex flex-col gap-1">
+      <div className="flex flex-col gap-0.5">
         <CardName card={card} />
-        {card.localName && (
-          <p className="text-sm text-foreground/50">{card.localName}</p>
-        )}
-        <p className="text-foreground/60">{formatSetName(card.set)}</p>
-        <div className="flex items-center justify-between gap-2 text-foreground/60">
+        <p className="truncate text-xs text-foreground/60" title={formatSetName(card.set)}>
+          {formatSetName(card.set)}
+        </p>
+        <div className="flex items-center justify-between gap-2 text-xs text-foreground/60">
           <span>#{card.number}</span>
           <RarityBadge card={card} />
         </div>

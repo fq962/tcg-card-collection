@@ -1116,7 +1116,7 @@
     {
       "localId": "070",
       "number": "070/081",
-      "name": "ダークベル",
+      "name": "Dark Bell",
       "nameJa": "ダークベル",
       "category": "Trainer",
       "rarity": "Uncommon",
@@ -1127,7 +1127,7 @@
     {
       "localId": "071",
       "number": "071/081",
-      "name": "古びたずがいの化石",
+      "name": "Antique Skull Fossil",
       "nameJa": "古びたずがいの化石",
       "category": "Trainer",
       "rarity": "Common",
@@ -1138,7 +1138,7 @@
     {
       "localId": "072",
       "number": "072/081",
-      "name": "古びたたての化石",
+      "name": "Antique Armor Fossil",
       "nameJa": "古びたたての化石",
       "category": "Trainer",
       "rarity": "Common",
@@ -1149,7 +1149,7 @@
     {
       "localId": "073",
       "number": "073/081",
-      "name": "ごうかいボム",
+      "name": "Tremendous Bomb",
       "nameJa": "ごうかいボム",
       "category": "Trainer",
       "rarity": "Uncommon",
@@ -1160,7 +1160,7 @@
     {
       "localId": "074",
       "number": "074/081",
-      "name": "リトライバッジ",
+      "name": "Backtrack Badge",
       "nameJa": "リトライバッジ",
       "category": "Trainer",
       "rarity": "Uncommon",
@@ -1171,7 +1171,7 @@
     {
       "localId": "075",
       "number": "075/081",
-      "name": "カスミの元気",
+      "name": "Misty's Vitality",
       "nameJa": "カスミの元気",
       "category": "Trainer",
       "rarity": "Uncommon",
@@ -1182,7 +1182,7 @@
     {
       "localId": "076",
       "number": "076/081",
-      "name": "グラジオの決戦",
+      "name": "Gladion's Final Battle",
       "nameJa": "グラジオの決戦",
       "category": "Trainer",
       "rarity": "Uncommon",
@@ -1193,7 +1193,7 @@
     {
       "localId": "077",
       "number": "077/081",
-      "name": "サビ組のしたっぱ",
+      "name": "Rust Syndicate Grunt",
       "nameJa": "サビ組のしたっぱ",
       "category": "Trainer",
       "rarity": "Uncommon",
@@ -1204,7 +1204,7 @@
     {
       "localId": "078",
       "number": "078/081",
-      "name": "ムク",
+      "name": "Gwynn",
       "nameJa": "ムク",
       "category": "Trainer",
       "rarity": "Uncommon",
@@ -1215,7 +1215,7 @@
     {
       "localId": "079",
       "number": "079/081",
-      "name": "化石採掘場",
+      "name": "Fossil Quarry",
       "nameJa": "化石採掘場",
       "category": "Trainer",
       "rarity": "Uncommon",
@@ -1226,7 +1226,7 @@
     {
       "localId": "080",
       "number": "080/081",
-      "name": "ボルト雷エネルギー",
+      "name": "Voltaic Lightning Energy",
       "nameJa": "ボルト雷エネルギー",
       "category": "Energy",
       "rarity": "Rare",
@@ -1236,7 +1236,7 @@
     {
       "localId": "081",
       "number": "081/081",
-      "name": "シャドー悪エネルギー",
+      "name": "Shadowy Darkness Energy",
       "nameJa": "シャドー悪エネルギー",
       "category": "Energy",
       "rarity": "Rare",
@@ -1566,7 +1566,7 @@
     {
       "localId": "102",
       "number": "102/081",
-      "name": "アイアンディフェンダー",
+      "name": "Iron Defender",
       "nameJa": "アイアンディフェンダー",
       "category": "Trainer",
       "rarity": "Ultra Rare",
@@ -1577,7 +1577,7 @@
     {
       "localId": "103",
       "number": "103/081",
-      "name": "エネルギーつけかえ",
+      "name": "Energy Switch",
       "nameJa": "エネルギーつけかえ",
       "category": "Trainer",
       "rarity": "Ultra Rare",
@@ -1588,7 +1588,7 @@
     {
       "localId": "104",
       "number": "104/081",
-      "name": "クラッシュハンマー",
+      "name": "Crushing Hammer",
       "nameJa": "クラッシュハンマー",
       "category": "Trainer",
       "rarity": "Ultra Rare",
@@ -1599,7 +1599,7 @@
     {
       "localId": "105",
       "number": "105/081",
-      "name": "ダークベル",
+      "name": "Dark Bell",
       "nameJa": "ダークベル",
       "category": "Trainer",
       "rarity": "Ultra Rare",
@@ -1610,7 +1610,7 @@
     {
       "localId": "106",
       "number": "106/081",
-      "name": "ごうかいボム",
+      "name": "Tremendous Bomb",
       "nameJa": "ごうかいボム",
       "category": "Trainer",
       "rarity": "Ultra Rare",
@@ -1621,7 +1621,7 @@
     {
       "localId": "107",
       "number": "107/081",
-      "name": "ブレイブバングル",
+      "name": "Brave Bangle",
       "nameJa": "ブレイブバングル",
       "category": "Trainer",
       "rarity": "Ultra Rare",
@@ -1632,7 +1632,7 @@
     {
       "localId": "108",
       "number": "108/081",
-      "name": "カスミの元気",
+      "name": "Misty's Vitality",
       "nameJa": "カスミの元気",
       "category": "Trainer",
       "rarity": "Ultra Rare",
@@ -1643,7 +1643,7 @@
     {
       "localId": "109",
       "number": "109/081",
-      "name": "グラジオの決戦",
+      "name": "Gladion's Final Battle",
       "nameJa": "グラジオの決戦",
       "category": "Trainer",
       "rarity": "Ultra Rare",
@@ -1654,7 +1654,7 @@
     {
       "localId": "110",
       "number": "110/081",
-      "name": "サビ組のしたっぱ",
+      "name": "Rust Syndicate Grunt",
       "nameJa": "サビ組のしたっぱ",
       "category": "Trainer",
       "rarity": "Ultra Rare",
@@ -1665,7 +1665,7 @@
     {
       "localId": "111",
       "number": "111/081",
-      "name": "ムク",
+      "name": "Gwynn",
       "nameJa": "ムク",
       "category": "Trainer",
       "rarity": "Ultra Rare",
@@ -1740,7 +1740,7 @@
     {
       "localId": "116",
       "number": "116/081",
-      "name": "グラジオの決戦",
+      "name": "Gladion's Final Battle",
       "nameJa": "グラジオの決戦",
       "category": "Trainer",
       "rarity": "Special illustration rare",
@@ -1751,7 +1751,7 @@
     {
       "localId": "117",
       "number": "117/081",
-      "name": "ムク",
+      "name": "Gwynn",
       "nameJa": "ムク",
       "category": "Trainer",
       "rarity": "Special illustration rare",
