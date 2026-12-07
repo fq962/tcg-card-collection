@@ -8,8 +8,8 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-pixelify), var(--font-dotgothic), ui-monospace, monospace;
+  --font-display: var(--font-press-start), var(--font-dotgothic), monospace;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -19,7 +19,128 @@
   }
 }
 
+html {
+  /* Fuente pixel un poco más grande: 1rem = 18px */
+  font-size: 112.5%;
+}
+
 body {
   background: var(--background);
   color: var(--foreground);
+}
+
+h1,
+h2 {
+  font-family: var(--font-display);
+  line-height: 1.6;
+}
+
+/* ───────────── Colores por tipo de Pokémon ─────────────
+   --t1 oscuro · --t2 base · --t3 brillo */
+[data-type] {
+  --t1: #4b5563; --t2: #9ca3af; --t3: #f3f4f6;
+}
+[data-type="grass"]     { --t1: #166534; --t2: #22c55e; --t3: #bbf7d0; }
+[data-type="fire"]      { --t1: #991b1b; --t2: #f97316; --t3: #fde68a; }
+[data-type="water"]     { --t1: #1e3a8a; --t2: #3b82f6; --t3: #bae6fd; }
+[data-type="lightning"] { --t1: #a16207; --t2: #facc15; --t3: #fef9c3; }
+[data-type="psychic"]   { --t1: #6b21a8; --t2: #d946ef; --t3: #f5d0fe; }
+[data-type="fighting"]  { --t1: #7c2d12; --t2: #ea580c; --t3: #fed7aa; }
+[data-type="darkness"]  { --t1: #111827; --t2: #4338ca; --t3: #a5b4fc; }
+[data-type="metal"]     { --t1: #374151; --t2: #94a3b8; --t3: #f8fafc; }
+[data-type="dragon"]    { --t1: #713f12; --t2: #ca8a04; --t3: #fef08a; }
+[data-type="fairy"]     { --t1: #9d174d; --t2: #f472b6; --t3: #fce7f3; }
+[data-type="colorless"] { --t1: #57534e; --t2: #d6d3d1; --t3: #ffffff; }
+
+/* ───────────── Nombre de carta según rareza ───────────── */
+.card-name[data-effect="tinted"] {
+  color: var(--t2);
+}
+
+.card-name[data-effect="chrome"],
+.card-name[data-effect="chrome-shine"],
+.card-name[data-effect="holo"],
+.card-name[data-effect="holo-shine"],
+.card-name[data-effect="gold-shine"] {
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 1px 0 rgb(0 0 0 / 0.35));
+}
+
+/* Cromado metálico teñido por el tipo */
+.card-name[data-effect="chrome"],
+.card-name[data-effect="chrome-shine"] {
+  background-image: linear-gradient(
+    180deg,
+    var(--t3) 0%,
+    var(--t2) 45%,
+    var(--t1) 50%,
+    var(--t2) 70%,
+    var(--t3) 100%
+  );
+}
+
+/* Holo arcoíris */
+.card-name[data-effect="holo"],
+.card-name[data-effect="holo-shine"] {
+  background-image: linear-gradient(
+    100deg,
+    #f43f5e, #f59e0b, #facc15, #22c55e, #06b6d4, #6366f1, #d946ef, #f43f5e
+  );
+  background-size: 200% 100%;
+}
+
+/* Oro */
+.card-name[data-effect="gold-shine"] {
+  background-image: linear-gradient(
+    100deg,
+    #92400e 0%, #fbbf24 25%, #fffbeb 40%, #f59e0b 55%, #92400e 75%, #fde68a 100%
+  );
+  background-size: 200% 100%;
+  filter: drop-shadow(0 0 6px rgb(251 191 36 / 0.55));
+}
+
+/* Brillo que recorre el texto */
+.card-name[data-effect="chrome-shine"] {
+  background-image:
+    linear-gradient(110deg, transparent 35%, rgb(255 255 255 / 0.95) 50%, transparent 65%),
+    linear-gradient(180deg, var(--t3) 0%, var(--t2) 45%, var(--t1) 50%, var(--t2) 70%, var(--t3) 100%);
+  background-size: 250% 100%, 100% 100%;
+}
+
+.card-name[data-effect$="-shine"] {
+  animation: shine 3s linear infinite;
+}
+
+@keyframes shine {
+  from { background-position: 100% 0, 0 0; }
+  to   { background-position: -150% 0, 0 0; }
+}
+
+/* Badge de rareza */
+.rarity-badge[data-effect="chrome"],
+.rarity-badge[data-effect="chrome-shine"] {
+  border-color: currentColor;
+  color: #94a3b8;
+}
+.rarity-badge[data-effect^="holo"] {
+  border-color: #d946ef;
+  color: #d946ef;
+}
+.rarity-badge[data-effect="gold-shine"] {
+  border-color: #f59e0b;
+  color: #f59e0b;
+}
+
+/* Marco brillante en cartas llamativas */
+.card-frame[data-flashy] {
+  border-image: linear-gradient(135deg, var(--t3), var(--t2), var(--t1), var(--t2), var(--t3)) 1;
+  box-shadow: 0 0 14px -2px var(--t2);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card-name[data-effect$="-shine"] {
+    animation: none;
+  }
 }

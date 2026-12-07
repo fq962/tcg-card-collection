@@ -1,0 +1,1897 @@
+{
+  "source": "https://github.com/tcgdex/cards-database/tree/master/data-asia/M/M5",
+  "syncedAt": "2026-12-07",
+  "set": {
+    "id": "M5",
+    "nameJa": "アビスアイ",
+    "releaseDate": "2026-05-22",
+    "official": 81,
+    "total": 118
+  },
+  "cards": [
+    {
+      "localId": "001",
+      "number": "001/081",
+      "name": "Tropius",
+      "nameJa": "トロピウス",
+      "category": "Pokemon",
+      "rarity": "Common",
+      "types": [
+        "Grass"
+      ],
+      "dexId": [
+        357
+      ],
+      "hp": 110,
+      "illustrator": "Akino Fukuji",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/001/high.webp"
+    },
+    {
+      "localId": "002",
+      "number": "002/081",
+      "name": "Grubbin",
+      "nameJa": "アゴジムシ",
+      "category": "Pokemon",
+      "rarity": "Common",
+      "types": [
+        "Grass"
+      ],
+      "dexId": [
+        736
+      ],
+      "hp": 70,
+      "illustrator": "Mina Nakai",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/002/high.webp"
+    },
+    {
+      "localId": "003",
+      "number": "003/081",
+      "name": "Fomantis",
+      "nameJa": "カリキリ",
+      "category": "Pokemon",
+      "rarity": "Common",
+      "types": [
+        "Grass"
+      ],
+      "dexId": [
+        753
+      ],
+      "hp": 70,
+      "illustrator": "nisimono",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/003/high.webp"
+    },
+    {
+      "localId": "004",
+      "number": "004/081",
+      "name": "Lurantis ex",
+      "nameJa": "ラランテスex",
+      "category": "Pokemon",
+      "rarity": "Double rare",
+      "types": [
+        "Grass"
+      ],
+      "dexId": [
+        754
+      ],
+      "hp": 260,
+      "illustrator": "5ban Graphics",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/004/high.webp"
+    },
+    {
+      "localId": "005",
+      "number": "005/081",
+      "name": "Poltchageist",
+      "nameJa": "チャデス",
+      "category": "Pokemon",
+      "rarity": "Common",
+      "types": [
+        "Grass"
+      ],
+      "dexId": [
+        1012
+      ],
+      "hp": 30,
+      "illustrator": "Mousho",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/005/high.webp"
+    },
+    {
+      "localId": "006",
+      "number": "006/081",
+      "name": "Sinistcha",
+      "nameJa": "ヤバソチャ",
+      "category": "Pokemon",
+      "rarity": "Uncommon",
+      "types": [
+        "Grass"
+      ],
+      "dexId": [
+        1013
+      ],
+      "hp": 60,
+      "illustrator": "mingo",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/006/high.webp"
+    },
+    {
+      "localId": "007",
+      "number": "007/081",
+      "name": "Heatran",
+      "nameJa": "ヒードラン",
+      "category": "Pokemon",
+      "rarity": "Uncommon",
+      "types": [
+        "Fire"
+      ],
+      "dexId": [
+        485
+      ],
+      "hp": 140,
+      "illustrator": "Takeshi Nakamura",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/007/high.webp"
+    },
+    {
+      "localId": "008",
+      "number": "008/081",
+      "name": "Sizzlipede",
+      "nameJa": "ヤクデ",
+      "category": "Pokemon",
+      "rarity": "Common",
+      "types": [
+        "Fire"
+      ],
+      "dexId": [
+        850
+      ],
+      "hp": 80,
+      "illustrator": "Yuya Oka",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/008/high.webp"
+    },
+    {
+      "localId": "009",
+      "number": "009/081",
+      "name": "Centiskorch",
+      "nameJa": "マルヤクデ",
+      "category": "Pokemon",
+      "rarity": "Common",
+      "types": [
+        "Fire"
+      ],
+      "dexId": [
+        851
+      ],
+      "hp": 140,
+      "illustrator": "Kouki Saitou",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/009/high.webp"
+    },
+    {
+      "localId": "010",
+      "number": "010/081",
+      "name": "Charcadet",
+      "nameJa": "カルボウ",
+      "category": "Pokemon",
+      "rarity": "Common",
+      "types": [
+        "Fire"
+      ],
+      "dexId": [
+        935
+      ],
+      "hp": 80,
+      "illustrator": "Ryuta Fuse",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/010/high.webp"
+    },
+    {
+      "localId": "011",
+      "number": "011/081",
+      "name": "Armarouge",
+      "nameJa": "グレンアルマ",
+      "category": "Pokemon",
+      "rarity": "Rare",
+      "types": [
+        "Fire"
+      ],
+      "dexId": [
+        936
+      ],
+      "hp": 140,
+      "illustrator": "Jiro Sasumo",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/011/high.webp"
+    },
+    {
+      "localId": "012",
+      "number": "012/081",
+      "name": "Goldeen",
+      "nameJa": "トサキント",
+      "category": "Pokemon",
+      "rarity": "Common",
+      "types": [
+        "Water"
+      ],
+      "dexId": [
+        118
+      ],
+      "hp": 70,
+      "illustrator": "Shibuzoh.",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/012/high.webp"
+    },
+    {
+      "localId": "013",
+      "number": "013/081",
+      "name": "Seaking",
+      "nameJa": "アズマオウ",
+      "category": "Pokemon",
+      "rarity": "Uncommon",
+      "types": [
+        "Water"
+      ],
+      "dexId": [
+        119
+      ],
+      "hp": 110,
+      "illustrator": "OKUBO",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/013/high.webp"
+    },
+    {
+      "localId": "014",
+      "number": "014/081",
+      "name": "Wailmer",
+      "nameJa": "ホエルコ",
+      "category": "Pokemon",
+      "rarity": "Common",
+      "types": [
+        "Water"
+      ],
+      "dexId": [
+        320
+      ],
+      "hp": 130,
+      "illustrator": "Asako Ito",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/014/high.webp"
+    },
+    {
+      "localId": "015",
+      "number": "015/081",
+      "name": "Wailord ex",
+      "nameJa": "ホエルオーex",
+      "category": "Pokemon",
+      "rarity": "Double rare",
+      "types": [
+        "Water"
+      ],
+      "dexId": [
+        321
+      ],
+      "hp": 380,
+      "illustrator": "5ban Graphics",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/015/high.webp"
+    },
+    {
+      "localId": "016",
+      "number": "016/081",
+      "name": "Relicanth",
+      "nameJa": "ジーランス",
+      "category": "Pokemon",
+      "rarity": "Uncommon",
+      "types": [
+        "Water"
+      ],
+      "dexId": [
+        369
+      ],
+      "hp": 100,
+      "illustrator": "Naoyo Kimura",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/016/high.webp"
+    },
+    {
+      "localId": "017",
+      "number": "017/081",
+      "name": "Popplio",
+      "nameJa": "アシマリ",
+      "category": "Pokemon",
+      "rarity": "Common",
+      "types": [
+        "Water"
+      ],
+      "dexId": [
+        728
+      ],
+      "hp": 70,
+      "illustrator": "Oswaldo KATO",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/017/high.webp"
+    },
+    {
+      "localId": "018",
+      "number": "018/081",
+      "name": "Brionne",
+      "nameJa": "オシャマリ",
+      "category": "Pokemon",
+      "rarity": "Common",
+      "types": [
+        "Water"
+      ],
+      "dexId": [
+        729
+      ],
+      "hp": 90,
+      "illustrator": "MINAMINAMI Take",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/018/high.webp"
+    },
+    {
+      "localId": "019",
+      "number": "019/081",
+      "name": "Primarina",
+      "nameJa": "アシレーヌ",
+      "category": "Pokemon",
+      "rarity": "Rare",
+      "types": [
+        "Water"
+      ],
+      "dexId": [
+        730
+      ],
+      "hp": 150,
+      "illustrator": "Taira Akitsu",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/019/high.webp"
+    },
+    {
+      "localId": "020",
+      "number": "020/081",
+      "name": "Finizen",
+      "nameJa": "ナミイルカ",
+      "category": "Pokemon",
+      "rarity": "Common",
+      "types": [
+        "Water"
+      ],
+      "dexId": [
+        963
+      ],
+      "hp": 80,
+      "illustrator": "Yukiko Baba",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/020/high.webp"
+    },
+    {
+      "localId": "021",
+      "number": "021/081",
+      "name": "Palafin",
+      "nameJa": "イルカマン",
+      "category": "Pokemon",
+      "rarity": "Uncommon",
+      "types": [
+        "Water"
+      ],
+      "dexId": [
+        964
+      ],
+      "hp": 150,
+      "illustrator": "satoma",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/021/high.webp"
+    },
+    {
+      "localId": "022",
+      "number": "022/081",
+      "name": "Electrike",
+      "nameJa": "ラクライ",
+      "category": "Pokemon",
+      "rarity": "Common",
+      "types": [
+        "Lightning"
+      ],
+      "dexId": [
+        309
+      ],
+      "hp": 70,
+      "illustrator": "Dsuke",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/022/high.webp"
+    },
+    {
+      "localId": "023",
+      "number": "023/081",
+      "name": "Manectric",
+      "nameJa": "ライボルト",
+      "category": "Pokemon",
+      "rarity": "Uncommon",
+      "types": [
+        "Lightning"
+      ],
+      "dexId": [
+        310
+      ],
+      "hp": 120,
+      "illustrator": "Uninori",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/023/high.webp"
+    },
+    {
+      "localId": "024",
+      "number": "024/081",
+      "name": "Charjabug",
+      "nameJa": "デンヂムシ",
+      "category": "Pokemon",
+      "rarity": "Common",
+      "types": [
+        "Lightning"
+      ],
+      "dexId": [
+        737
+      ],
+      "hp": 100,
+      "illustrator": "Kazuhisa Uragami",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/024/high.webp"
+    },
+    {
+      "localId": "025",
+      "number": "025/081",
+      "name": "Vikavolt",
+      "nameJa": "クワガノン",
+      "category": "Pokemon",
+      "rarity": "Uncommon",
+      "types": [
+        "Lightning"
+      ],
+      "dexId": [
+        738
+      ],
+      "hp": 160,
+      "illustrator": "KEIICHIRO ITO",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/025/high.webp"
+    },
+    {
+      "localId": "026",
+      "number": "026/081",
+      "name": "Mega Zeraora ex",
+      "nameJa": "メガゼラオラex",
+      "category": "Pokemon",
+      "rarity": "Double rare",
+      "types": [
+        "Lightning"
+      ],
+      "dexId": [
+        807
+      ],
+      "hp": 270,
+      "illustrator": "5ban Graphics",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/026/high.webp"
+    },
+    {
+      "localId": "027",
+      "number": "027/081",
+      "name": "Miraidon",
+      "nameJa": "ミライドン",
+      "category": "Pokemon",
+      "rarity": "Uncommon",
+      "types": [
+        "Lightning"
+      ],
+      "dexId": [
+        1008
+      ],
+      "hp": 120,
+      "illustrator": "mashu",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/027/high.webp"
+    },
+    {
+      "localId": "028",
+      "number": "028/081",
+      "name": "Slowpoke",
+      "nameJa": "ヤドン",
+      "category": "Pokemon",
+      "rarity": "Common",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        79
+      ],
+      "hp": 70,
+      "illustrator": "Nelnal",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/028/high.webp"
+    },
+    {
+      "localId": "029",
+      "number": "029/081",
+      "name": "Slowbro",
+      "nameJa": "ヤドラン",
+      "category": "Pokemon",
+      "rarity": "Uncommon",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        80
+      ],
+      "hp": 130,
+      "illustrator": "CHORISO",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/029/high.webp"
+    },
+    {
+      "localId": "030",
+      "number": "030/081",
+      "name": "Jynx",
+      "nameJa": "ルージュラ",
+      "category": "Pokemon",
+      "rarity": "Common",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        124
+      ],
+      "hp": 100,
+      "illustrator": "Yoshimoto Yoshimon",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/030/high.webp"
+    },
+    {
+      "localId": "031",
+      "number": "031/081",
+      "name": "Shuppet",
+      "nameJa": "カゲボウズ",
+      "category": "Pokemon",
+      "rarity": "Common",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        353
+      ],
+      "hp": 50,
+      "illustrator": "Bun Toujo",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/031/high.webp"
+    },
+    {
+      "localId": "032",
+      "number": "032/081",
+      "name": "Banette",
+      "nameJa": "ジュペッタ",
+      "category": "Pokemon",
+      "rarity": "Uncommon",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        354
+      ],
+      "hp": 80,
+      "illustrator": "Mugi Hamada",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/032/high.webp"
+    },
+    {
+      "localId": "033",
+      "number": "033/081",
+      "name": "Spiritomb",
+      "nameJa": "ミカルゲ",
+      "category": "Pokemon",
+      "rarity": "Rare",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        442
+      ],
+      "hp": 60,
+      "illustrator": "danciao",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/033/high.webp"
+    },
+    {
+      "localId": "034",
+      "number": "034/081",
+      "name": "Litwick",
+      "nameJa": "ヒトモシ",
+      "category": "Pokemon",
+      "rarity": "Common",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        607
+      ],
+      "hp": 70,
+      "illustrator": "HYOGONOSUKE",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/034/high.webp"
+    },
+    {
+      "localId": "035",
+      "number": "035/081",
+      "name": "Lampent",
+      "nameJa": "ランプラー",
+      "category": "Pokemon",
+      "rarity": "Common",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        608
+      ],
+      "hp": 90,
+      "illustrator": "sowsow",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/035/high.webp"
+    },
+    {
+      "localId": "036",
+      "number": "036/081",
+      "name": "Mega Chandelure ex",
+      "nameJa": "メガシャンデラex",
+      "category": "Pokemon",
+      "rarity": "Double rare",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        609
+      ],
+      "hp": 350,
+      "illustrator": "5ban Graphics",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/036/high.webp"
+    },
+    {
+      "localId": "037",
+      "number": "037/081",
+      "name": "Dhelmise",
+      "nameJa": "ダダリン",
+      "category": "Pokemon",
+      "rarity": "Uncommon",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        781
+      ],
+      "hp": 140,
+      "illustrator": "Oku",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/037/high.webp"
+    },
+    {
+      "localId": "038",
+      "number": "038/081",
+      "name": "Marshadow",
+      "nameJa": "マーシャドー",
+      "category": "Pokemon",
+      "rarity": "Uncommon",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        802
+      ],
+      "hp": 90,
+      "illustrator": "Nakamura Ippan",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/038/high.webp"
+    },
+    {
+      "localId": "039",
+      "number": "039/081",
+      "name": "Annihilape",
+      "nameJa": "コノヨザル",
+      "category": "Pokemon",
+      "rarity": "Uncommon",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        979
+      ],
+      "hp": 150,
+      "illustrator": "Haru Akasaka",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/039/high.webp"
+    },
+    {
+      "localId": "040",
+      "number": "040/081",
+      "name": "Mankey",
+      "nameJa": "マンキー",
+      "category": "Pokemon",
+      "rarity": "Common",
+      "types": [
+        "Fighting"
+      ],
+      "dexId": [
+        56
+      ],
+      "hp": 50,
+      "illustrator": "Yuka Morii",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/040/high.webp"
+    },
+    {
+      "localId": "041",
+      "number": "041/081",
+      "name": "Primeape",
+      "nameJa": "オコリザル",
+      "category": "Pokemon",
+      "rarity": "Common",
+      "types": [
+        "Fighting"
+      ],
+      "dexId": [
+        57
+      ],
+      "hp": 110,
+      "illustrator": "GOSSAN",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/041/high.webp"
+    },
+    {
+      "localId": "042",
+      "number": "042/081",
+      "name": "Cranidos",
+      "nameJa": "ズガイドス",
+      "category": "Pokemon",
+      "rarity": "Common",
+      "types": [
+        "Fighting"
+      ],
+      "dexId": [
+        408
+      ],
+      "hp": 100,
+      "illustrator": "Hideki Ishikawa",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/042/high.webp"
+    },
+    {
+      "localId": "043",
+      "number": "043/081",
+      "name": "Rampardos ex",
+      "nameJa": "ラムパルドex",
+      "category": "Pokemon",
+      "rarity": "Double rare",
+      "types": [
+        "Fighting"
+      ],
+      "dexId": [
+        409
+      ],
+      "hp": 330,
+      "illustrator": "hncl",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/043/high.webp"
+    },
+    {
+      "localId": "044",
+      "number": "044/081",
+      "name": "Drilbur",
+      "nameJa": "モグリュー",
+      "category": "Pokemon",
+      "rarity": "Common",
+      "types": [
+        "Fighting"
+      ],
+      "dexId": [
+        529
+      ],
+      "hp": 70,
+      "illustrator": "Atsushi Furusawa",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/044/high.webp"
+    },
+    {
+      "localId": "045",
+      "number": "045/081",
+      "name": "Koraidon",
+      "nameJa": "コライドン",
+      "category": "Pokemon",
+      "rarity": "Uncommon",
+      "types": [
+        "Fighting"
+      ],
+      "dexId": [
+        1007
+      ],
+      "hp": 130,
+      "illustrator": "kodama",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/045/high.webp"
+    },
+    {
+      "localId": "046",
+      "number": "046/081",
+      "name": "Mega Darkrai ex",
+      "nameJa": "メガダークライex",
+      "category": "Pokemon",
+      "rarity": "Double rare",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        491
+      ],
+      "hp": 280,
+      "illustrator": "5ban Graphics",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/046/high.webp"
+    },
+    {
+      "localId": "047",
+      "number": "047/081",
+      "name": "Vullaby",
+      "nameJa": "バルチャイ",
+      "category": "Pokemon",
+      "rarity": "Common",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        629
+      ],
+      "hp": 70,
+      "illustrator": "Shiburingaru",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/047/high.webp"
+    },
+    {
+      "localId": "048",
+      "number": "048/081",
+      "name": "Mandibuzz",
+      "nameJa": "バルジーナ",
+      "category": "Pokemon",
+      "rarity": "Common",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        630
+      ],
+      "hp": 120,
+      "illustrator": "Nisota Niso",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/048/high.webp"
+    },
+    {
+      "localId": "049",
+      "number": "049/081",
+      "name": "Inkay",
+      "nameJa": "マーイーカ",
+      "category": "Pokemon",
+      "rarity": "Common",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        686
+      ],
+      "hp": 60,
+      "illustrator": "Yuriko Akase",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/049/high.webp"
+    },
+    {
+      "localId": "050",
+      "number": "050/081",
+      "name": "Malamar",
+      "nameJa": "カラマネロ",
+      "category": "Pokemon",
+      "rarity": "Uncommon",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        687
+      ],
+      "hp": 120,
+      "illustrator": "Naoki Saito",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/050/high.webp"
+    },
+    {
+      "localId": "051",
+      "number": "051/081",
+      "name": "Nickit",
+      "nameJa": "クスネ",
+      "category": "Pokemon",
+      "rarity": "Common",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        827
+      ],
+      "hp": 70,
+      "illustrator": "Krgc",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/051/high.webp"
+    },
+    {
+      "localId": "052",
+      "number": "052/081",
+      "name": "Thievul",
+      "nameJa": "フォクスライ",
+      "category": "Pokemon",
+      "rarity": "Uncommon",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        828
+      ],
+      "hp": 100,
+      "illustrator": "GOTO minori",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/052/high.webp"
+    },
+    {
+      "localId": "053",
+      "number": "053/081",
+      "name": "Morpeko ex",
+      "nameJa": "モルペコex",
+      "category": "Pokemon",
+      "rarity": "Double rare",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        877
+      ],
+      "hp": 180,
+      "illustrator": "aky CG Works",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/053/high.webp"
+    },
+    {
+      "localId": "054",
+      "number": "054/081",
+      "name": "Zarude",
+      "nameJa": "ザルード",
+      "category": "Pokemon",
+      "rarity": "Uncommon",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        893
+      ],
+      "hp": 130,
+      "illustrator": "matazo",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/054/high.webp"
+    },
+    {
+      "localId": "055",
+      "number": "055/081",
+      "name": "Maschiff",
+      "nameJa": "オラチフ",
+      "category": "Pokemon",
+      "rarity": "Common",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        942
+      ],
+      "hp": 70,
+      "illustrator": "ryoma uratsuka",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/055/high.webp"
+    },
+    {
+      "localId": "056",
+      "number": "056/081",
+      "name": "Mabosstiff",
+      "nameJa": "マフィティフ",
+      "category": "Pokemon",
+      "rarity": "Common",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        943
+      ],
+      "hp": 140,
+      "illustrator": "kawayoo",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/056/high.webp"
+    },
+    {
+      "localId": "057",
+      "number": "057/081",
+      "name": "Chi-Yu",
+      "nameJa": "イーユイ",
+      "category": "Pokemon",
+      "rarity": "Rare",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        1004
+      ],
+      "hp": 90,
+      "illustrator": "IKEDA Saki",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/057/high.webp"
+    },
+    {
+      "localId": "058",
+      "number": "058/081",
+      "name": "Skarmory",
+      "nameJa": "エアームド",
+      "category": "Pokemon",
+      "rarity": "Common",
+      "types": [
+        "Metal"
+      ],
+      "dexId": [
+        227
+      ],
+      "hp": 120,
+      "illustrator": "Anesaki Dynamic",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/058/high.webp"
+    },
+    {
+      "localId": "059",
+      "number": "059/081",
+      "name": "Shieldon",
+      "nameJa": "タテトプス",
+      "category": "Pokemon",
+      "rarity": "Common",
+      "types": [
+        "Metal"
+      ],
+      "dexId": [
+        410
+      ],
+      "hp": 100,
+      "illustrator": "Kurata So",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/059/high.webp"
+    },
+    {
+      "localId": "060",
+      "number": "060/081",
+      "name": "Bastiodon",
+      "nameJa": "トリデプス",
+      "category": "Pokemon",
+      "rarity": "Rare",
+      "types": [
+        "Metal"
+      ],
+      "dexId": [
+        411
+      ],
+      "hp": 160,
+      "illustrator": "Kinu Nishimura",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/060/high.webp"
+    },
+    {
+      "localId": "061",
+      "number": "061/081",
+      "name": "Bronzor",
+      "nameJa": "ドーミラー",
+      "category": "Pokemon",
+      "rarity": "Common",
+      "types": [
+        "Metal"
+      ],
+      "dexId": [
+        436
+      ],
+      "hp": 80,
+      "illustrator": "Saboteri",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/061/high.webp"
+    },
+    {
+      "localId": "062",
+      "number": "062/081",
+      "name": "Bronzong",
+      "nameJa": "ドータクン",
+      "category": "Pokemon",
+      "rarity": "Uncommon",
+      "types": [
+        "Metal"
+      ],
+      "dexId": [
+        437
+      ],
+      "hp": 130,
+      "illustrator": "Uta",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/062/high.webp"
+    },
+    {
+      "localId": "063",
+      "number": "063/081",
+      "name": "Mega Excadrill ex",
+      "nameJa": "メガドリュウズex",
+      "category": "Pokemon",
+      "rarity": "Double rare",
+      "types": [
+        "Metal"
+      ],
+      "dexId": [
+        530
+      ],
+      "hp": 340,
+      "illustrator": "Keisuke Azuma",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/063/high.webp"
+    },
+    {
+      "localId": "064",
+      "number": "064/081",
+      "name": "Pikipek",
+      "nameJa": "ツツケラ",
+      "category": "Pokemon",
+      "rarity": "Common",
+      "types": [
+        "Colorless"
+      ],
+      "dexId": [
+        731
+      ],
+      "hp": 70,
+      "illustrator": "Koji Nakata",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/064/high.webp"
+    },
+    {
+      "localId": "065",
+      "number": "065/081",
+      "name": "Trumbeak",
+      "nameJa": "ケララッパ",
+      "category": "Pokemon",
+      "rarity": "Common",
+      "types": [
+        "Colorless"
+      ],
+      "dexId": [
+        732
+      ],
+      "hp": 90,
+      "illustrator": "miki kudo",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/065/high.webp"
+    },
+    {
+      "localId": "066",
+      "number": "066/081",
+      "name": "Toucannon",
+      "nameJa": "ドデカバシ",
+      "category": "Pokemon",
+      "rarity": "Uncommon",
+      "types": [
+        "Colorless"
+      ],
+      "dexId": [
+        733
+      ],
+      "hp": 150,
+      "illustrator": "Masako Tomii",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/066/high.webp"
+    },
+    {
+      "localId": "067",
+      "number": "067/081",
+      "name": "Type: Null",
+      "nameJa": "タイプ：ヌル",
+      "category": "Pokemon",
+      "rarity": "Common",
+      "types": [
+        "Colorless"
+      ],
+      "dexId": [
+        772
+      ],
+      "hp": 110,
+      "illustrator": "Ligton",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/067/high.webp"
+    },
+    {
+      "localId": "068",
+      "number": "068/081",
+      "name": "Silvally",
+      "nameJa": "シルヴァディ",
+      "category": "Pokemon",
+      "rarity": "Rare",
+      "types": [
+        "Colorless"
+      ],
+      "dexId": [
+        773
+      ],
+      "hp": 140,
+      "illustrator": "Takumi Wada",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/068/high.webp"
+    },
+    {
+      "localId": "069",
+      "number": "069/081",
+      "name": "Bombirdier",
+      "nameJa": "オトシドリ",
+      "category": "Pokemon",
+      "rarity": "Common",
+      "types": [
+        "Colorless"
+      ],
+      "dexId": [
+        962
+      ],
+      "hp": 100,
+      "illustrator": "Wintr Wandr",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/069/high.webp"
+    },
+    {
+      "localId": "070",
+      "number": "070/081",
+      "name": "ダークベル",
+      "nameJa": "ダークベル",
+      "category": "Trainer",
+      "rarity": "Uncommon",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Toyste Beach",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/070/high.webp"
+    },
+    {
+      "localId": "071",
+      "number": "071/081",
+      "name": "古びたずがいの化石",
+      "nameJa": "古びたずがいの化石",
+      "category": "Trainer",
+      "rarity": "Common",
+      "types": [],
+      "dexId": [],
+      "illustrator": "AYUMI ODASHIMA",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/071/high.webp"
+    },
+    {
+      "localId": "072",
+      "number": "072/081",
+      "name": "古びたたての化石",
+      "nameJa": "古びたたての化石",
+      "category": "Trainer",
+      "rarity": "Common",
+      "types": [],
+      "dexId": [],
+      "illustrator": "AYUMI ODASHIMA",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/072/high.webp"
+    },
+    {
+      "localId": "073",
+      "number": "073/081",
+      "name": "ごうかいボム",
+      "nameJa": "ごうかいボム",
+      "category": "Trainer",
+      "rarity": "Uncommon",
+      "types": [],
+      "dexId": [],
+      "illustrator": "inose yukie",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/073/high.webp"
+    },
+    {
+      "localId": "074",
+      "number": "074/081",
+      "name": "リトライバッジ",
+      "nameJa": "リトライバッジ",
+      "category": "Trainer",
+      "rarity": "Uncommon",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Toyste Beach",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/074/high.webp"
+    },
+    {
+      "localId": "075",
+      "number": "075/081",
+      "name": "カスミの元気",
+      "nameJa": "カスミの元気",
+      "category": "Trainer",
+      "rarity": "Uncommon",
+      "types": [],
+      "dexId": [],
+      "illustrator": "En Morikura",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/075/high.webp"
+    },
+    {
+      "localId": "076",
+      "number": "076/081",
+      "name": "グラジオの決戦",
+      "nameJa": "グラジオの決戦",
+      "category": "Trainer",
+      "rarity": "Uncommon",
+      "types": [],
+      "dexId": [],
+      "illustrator": "akagi",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/076/high.webp"
+    },
+    {
+      "localId": "077",
+      "number": "077/081",
+      "name": "サビ組のしたっぱ",
+      "nameJa": "サビ組のしたっぱ",
+      "category": "Trainer",
+      "rarity": "Uncommon",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Teeziro",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/077/high.webp"
+    },
+    {
+      "localId": "078",
+      "number": "078/081",
+      "name": "ムク",
+      "nameJa": "ムク",
+      "category": "Trainer",
+      "rarity": "Uncommon",
+      "types": [],
+      "dexId": [],
+      "illustrator": "nagimiso",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/078/high.webp"
+    },
+    {
+      "localId": "079",
+      "number": "079/081",
+      "name": "化石採掘場",
+      "nameJa": "化石採掘場",
+      "category": "Trainer",
+      "rarity": "Uncommon",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Oswaldo KATO",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/079/high.webp"
+    },
+    {
+      "localId": "080",
+      "number": "080/081",
+      "name": "ボルト雷エネルギー",
+      "nameJa": "ボルト雷エネルギー",
+      "category": "Energy",
+      "rarity": "Rare",
+      "types": [],
+      "dexId": [],
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/080/high.webp"
+    },
+    {
+      "localId": "081",
+      "number": "081/081",
+      "name": "シャドー悪エネルギー",
+      "nameJa": "シャドー悪エネルギー",
+      "category": "Energy",
+      "rarity": "Rare",
+      "types": [],
+      "dexId": [],
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/081/high.webp"
+    },
+    {
+      "localId": "082",
+      "number": "082/081",
+      "name": "Fomantis",
+      "nameJa": "カリキリ",
+      "category": "Pokemon",
+      "rarity": "Illustration rare",
+      "types": [
+        "Grass"
+      ],
+      "dexId": [
+        753
+      ],
+      "hp": 70,
+      "illustrator": "Jiro Sasumo",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/082/high.webp"
+    },
+    {
+      "localId": "083",
+      "number": "083/081",
+      "name": "Armarouge",
+      "nameJa": "グレンアルマ",
+      "category": "Pokemon",
+      "rarity": "Illustration rare",
+      "types": [
+        "Fire"
+      ],
+      "dexId": [
+        936
+      ],
+      "hp": 140,
+      "illustrator": "Iwamoto05",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/083/high.webp"
+    },
+    {
+      "localId": "084",
+      "number": "084/081",
+      "name": "Goldeen",
+      "nameJa": "トサキント",
+      "category": "Pokemon",
+      "rarity": "Illustration rare",
+      "types": [
+        "Water"
+      ],
+      "dexId": [
+        118
+      ],
+      "hp": 70,
+      "illustrator": "Gemi",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/084/high.webp"
+    },
+    {
+      "localId": "085",
+      "number": "085/081",
+      "name": "Primarina",
+      "nameJa": "アシレーヌ",
+      "category": "Pokemon",
+      "rarity": "Illustration rare",
+      "types": [
+        "Water"
+      ],
+      "dexId": [
+        730
+      ],
+      "hp": 150,
+      "illustrator": "satoma",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/085/high.webp"
+    },
+    {
+      "localId": "086",
+      "number": "086/081",
+      "name": "Manectric",
+      "nameJa": "ライボルト",
+      "category": "Pokemon",
+      "rarity": "Illustration rare",
+      "types": [
+        "Lightning"
+      ],
+      "dexId": [
+        310
+      ],
+      "hp": 120,
+      "illustrator": "HICO KIM",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/086/high.webp"
+    },
+    {
+      "localId": "087",
+      "number": "087/081",
+      "name": "Slowbro",
+      "nameJa": "ヤドラン",
+      "category": "Pokemon",
+      "rarity": "Illustration rare",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        80
+      ],
+      "hp": 130,
+      "illustrator": "Mékayu",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/087/high.webp"
+    },
+    {
+      "localId": "088",
+      "number": "088/081",
+      "name": "Dhelmise",
+      "nameJa": "ダダリン",
+      "category": "Pokemon",
+      "rarity": "Illustration rare",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        781
+      ],
+      "hp": 140,
+      "illustrator": "Nakamura Ippan",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/088/high.webp"
+    },
+    {
+      "localId": "089",
+      "number": "089/081",
+      "name": "Thievul",
+      "nameJa": "フォクスライ",
+      "category": "Pokemon",
+      "rarity": "Illustration rare",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        828
+      ],
+      "hp": 100,
+      "illustrator": "Jerky",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/089/high.webp"
+    },
+    {
+      "localId": "090",
+      "number": "090/081",
+      "name": "Zarude",
+      "nameJa": "ザルード",
+      "category": "Pokemon",
+      "rarity": "Illustration rare",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        893
+      ],
+      "hp": 130,
+      "illustrator": "IKEDA Saki",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/090/high.webp"
+    },
+    {
+      "localId": "091",
+      "number": "091/081",
+      "name": "Bastiodon",
+      "nameJa": "トリデプス",
+      "category": "Pokemon",
+      "rarity": "Illustration rare",
+      "types": [
+        "Metal"
+      ],
+      "dexId": [
+        411
+      ],
+      "hp": 160,
+      "illustrator": "Yoriyuki Ikegami",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/091/high.webp"
+    },
+    {
+      "localId": "092",
+      "number": "092/081",
+      "name": "Toucannon",
+      "nameJa": "ドデカバシ",
+      "category": "Pokemon",
+      "rarity": "Illustration rare",
+      "types": [
+        "Colorless"
+      ],
+      "dexId": [
+        733
+      ],
+      "hp": 150,
+      "illustrator": "miki kudo",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/092/high.webp"
+    },
+    {
+      "localId": "093",
+      "number": "093/081",
+      "name": "Silvally",
+      "nameJa": "シルヴァディ",
+      "category": "Pokemon",
+      "rarity": "Illustration rare",
+      "types": [
+        "Colorless"
+      ],
+      "dexId": [
+        773
+      ],
+      "hp": 140,
+      "illustrator": "DOM",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/093/high.webp"
+    },
+    {
+      "localId": "094",
+      "number": "094/081",
+      "name": "Lurantis ex",
+      "nameJa": "ラランテスex",
+      "category": "Pokemon",
+      "rarity": "Ultra Rare",
+      "types": [
+        "Grass"
+      ],
+      "dexId": [
+        754
+      ],
+      "hp": 260,
+      "illustrator": "5ban Graphics",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/094/high.webp"
+    },
+    {
+      "localId": "095",
+      "number": "095/081",
+      "name": "Wailord ex",
+      "nameJa": "ホエルオーex",
+      "category": "Pokemon",
+      "rarity": "Ultra Rare",
+      "types": [
+        "Water"
+      ],
+      "dexId": [
+        321
+      ],
+      "hp": 380,
+      "illustrator": "5ban Graphics",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/095/high.webp"
+    },
+    {
+      "localId": "096",
+      "number": "096/081",
+      "name": "Mega Zeraora ex",
+      "nameJa": "メガゼラオラex",
+      "category": "Pokemon",
+      "rarity": "Ultra Rare",
+      "types": [
+        "Lightning"
+      ],
+      "dexId": [
+        807
+      ],
+      "hp": 270,
+      "illustrator": "5ban Graphics",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/096/high.webp"
+    },
+    {
+      "localId": "097",
+      "number": "097/081",
+      "name": "Mega Chandelure ex",
+      "nameJa": "メガシャンデラex",
+      "category": "Pokemon",
+      "rarity": "Ultra Rare",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        609
+      ],
+      "hp": 350,
+      "illustrator": "5ban Graphics",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/097/high.webp"
+    },
+    {
+      "localId": "098",
+      "number": "098/081",
+      "name": "Rampardos ex",
+      "nameJa": "ラムパルドex",
+      "category": "Pokemon",
+      "rarity": "Ultra Rare",
+      "types": [
+        "Fighting"
+      ],
+      "dexId": [
+        409
+      ],
+      "hp": 330,
+      "illustrator": "5ban Graphics",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/098/high.webp"
+    },
+    {
+      "localId": "099",
+      "number": "099/081",
+      "name": "Mega Darkrai ex",
+      "nameJa": "メガダークライex",
+      "category": "Pokemon",
+      "rarity": "Ultra Rare",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        491
+      ],
+      "hp": 280,
+      "illustrator": "5ban Graphics",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/099/high.webp"
+    },
+    {
+      "localId": "100",
+      "number": "100/081",
+      "name": "Morpeko ex",
+      "nameJa": "モルペコex",
+      "category": "Pokemon",
+      "rarity": "Ultra Rare",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        877
+      ],
+      "hp": 180,
+      "illustrator": "5ban Graphics",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/100/high.webp"
+    },
+    {
+      "localId": "101",
+      "number": "101/081",
+      "name": "Mega Excadrill ex",
+      "nameJa": "メガドリュウズex",
+      "category": "Pokemon",
+      "rarity": "Ultra Rare",
+      "types": [
+        "Metal"
+      ],
+      "dexId": [
+        530
+      ],
+      "hp": 340,
+      "illustrator": "Keisuke Azuma",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/101/high.webp"
+    },
+    {
+      "localId": "102",
+      "number": "102/081",
+      "name": "アイアンディフェンダー",
+      "nameJa": "アイアンディフェンダー",
+      "category": "Trainer",
+      "rarity": "Ultra Rare",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Studio Bora Inc.",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/102/high.webp"
+    },
+    {
+      "localId": "103",
+      "number": "103/081",
+      "name": "エネルギーつけかえ",
+      "nameJa": "エネルギーつけかえ",
+      "category": "Trainer",
+      "rarity": "Ultra Rare",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Studio Bora Inc.",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/103/high.webp"
+    },
+    {
+      "localId": "104",
+      "number": "104/081",
+      "name": "クラッシュハンマー",
+      "nameJa": "クラッシュハンマー",
+      "category": "Trainer",
+      "rarity": "Ultra Rare",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Ayaka Yoshida",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/104/high.webp"
+    },
+    {
+      "localId": "105",
+      "number": "105/081",
+      "name": "ダークベル",
+      "nameJa": "ダークベル",
+      "category": "Trainer",
+      "rarity": "Ultra Rare",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Toyste Beach",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/105/high.webp"
+    },
+    {
+      "localId": "106",
+      "number": "106/081",
+      "name": "ごうかいボム",
+      "nameJa": "ごうかいボム",
+      "category": "Trainer",
+      "rarity": "Ultra Rare",
+      "types": [],
+      "dexId": [],
+      "illustrator": "inose yukie",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/106/high.webp"
+    },
+    {
+      "localId": "107",
+      "number": "107/081",
+      "name": "ブレイブバングル",
+      "nameJa": "ブレイブバングル",
+      "category": "Trainer",
+      "rarity": "Ultra Rare",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Toyste Beach",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/107/high.webp"
+    },
+    {
+      "localId": "108",
+      "number": "108/081",
+      "name": "カスミの元気",
+      "nameJa": "カスミの元気",
+      "category": "Trainer",
+      "rarity": "Ultra Rare",
+      "types": [],
+      "dexId": [],
+      "illustrator": "En Morikura",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/108/high.webp"
+    },
+    {
+      "localId": "109",
+      "number": "109/081",
+      "name": "グラジオの決戦",
+      "nameJa": "グラジオの決戦",
+      "category": "Trainer",
+      "rarity": "Ultra Rare",
+      "types": [],
+      "dexId": [],
+      "illustrator": "akagi",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/109/high.webp"
+    },
+    {
+      "localId": "110",
+      "number": "110/081",
+      "name": "サビ組のしたっぱ",
+      "nameJa": "サビ組のしたっぱ",
+      "category": "Trainer",
+      "rarity": "Ultra Rare",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Teeziro",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/110/high.webp"
+    },
+    {
+      "localId": "111",
+      "number": "111/081",
+      "name": "ムク",
+      "nameJa": "ムク",
+      "category": "Trainer",
+      "rarity": "Ultra Rare",
+      "types": [],
+      "dexId": [],
+      "illustrator": "nagimiso",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/111/high.webp"
+    },
+    {
+      "localId": "112",
+      "number": "112/081",
+      "name": "Mega Zeraora ex",
+      "nameJa": "メガゼラオラex",
+      "category": "Pokemon",
+      "rarity": "Special illustration rare",
+      "types": [
+        "Lightning"
+      ],
+      "dexId": [
+        807
+      ],
+      "hp": 270,
+      "illustrator": "GIDORA",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/112/high.webp"
+    },
+    {
+      "localId": "113",
+      "number": "113/081",
+      "name": "Mega Chandelure ex",
+      "nameJa": "メガシャンデラex",
+      "category": "Pokemon",
+      "rarity": "Special illustration rare",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        609
+      ],
+      "hp": 350,
+      "illustrator": "REND",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/113/high.webp"
+    },
+    {
+      "localId": "114",
+      "number": "114/081",
+      "name": "Mega Darkrai ex",
+      "nameJa": "メガダークライex",
+      "category": "Pokemon",
+      "rarity": "Special illustration rare",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        491
+      ],
+      "hp": 280,
+      "illustrator": "AKIRA EGAWA",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/114/high.webp"
+    },
+    {
+      "localId": "115",
+      "number": "115/081",
+      "name": "Morpeko ex",
+      "nameJa": "モルペコex",
+      "category": "Pokemon",
+      "rarity": "Special illustration rare",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        877
+      ],
+      "hp": 180,
+      "illustrator": "NC Empire",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/115/high.webp"
+    },
+    {
+      "localId": "116",
+      "number": "116/081",
+      "name": "グラジオの決戦",
+      "nameJa": "グラジオの決戦",
+      "category": "Trainer",
+      "rarity": "Special illustration rare",
+      "types": [],
+      "dexId": [],
+      "illustrator": "DOM",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/116/high.webp"
+    },
+    {
+      "localId": "117",
+      "number": "117/081",
+      "name": "ムク",
+      "nameJa": "ムク",
+      "category": "Trainer",
+      "rarity": "Special illustration rare",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Naoki Saito",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/117/high.webp"
+    },
+    {
+      "localId": "118",
+      "number": "118/081",
+      "name": "Mega Darkrai ex",
+      "nameJa": "メガダークライex",
+      "category": "Pokemon",
+      "rarity": "Mega Hyper Rare",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        491
+      ],
+      "hp": 280,
+      "illustrator": "5ban Graphics",
+      "imageUrl": "https://assets.tcgdex.net/ja/M/M5/118/high.webp"
+    }
+  ]
+}

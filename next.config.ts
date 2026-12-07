@@ -6,6 +6,12 @@ const nextConfig: NextConfig = {
     agentFeedback: true,
   },
   cacheComponents: true,
+  images: {
+    remotePatterns: [
+      new URL("https://assets.tcgdex.net/**"),
+      new URL("https://images.pokemontcg.io/**"),
+    ],
+  },
   partialPrefetching: true,
   turbopack: {
     rules: {

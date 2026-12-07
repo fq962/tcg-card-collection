@@ -8,7 +8,15 @@ App para explorar cartas de Pokémon TCG, agregarlas a una wishlist y organizarl
 npm run dev     # servidor de desarrollo
 npm run build   # build de producción
 npm run lint    # ESLint
+npm run sync:m5 # Regenera los datos del set M5 desde TCGdex
 ```
+
+## Datos de cartas
+
+Los sets se guardan como snapshot JSON en `src/features/cards/data/sets/`,
+generados por `scripts/sync-tcgdex-set.mjs` a partir de la base de datos pública de
+[TCGdex](https://github.com/tcgdex/cards-database) (nombres en inglés vía [PokeAPI](https://pokeapi.co)).
+Las imágenes se cargan desde `assets.tcgdex.net`.
 
 ## Estructura
 
