@@ -5,20 +5,23 @@ import { CardImage } from "./card-image";
 import { CardName } from "./card-name";
 import { RarityBadge } from "./rarity-badge";
 
-export function CardTile({ card }: { card: Card }) {
+export function CardTile({ card, onSelect }: { card: Card; onSelect?: () => void }) {
   const flashy = isFlashy(card.rarity);
 
   return (
     <article className="flex flex-col gap-2">
-      <div
-        className={`card-frame relative aspect-[63/88] overflow-hidden rounded-lg border-2 bg-foreground/5 ${
+      <button
+        type="button"
+        onClick={onSelect}
+        aria-label={`Ver ${card.name} en grande`}
+        className={`card-frame relative aspect-[63/88] cursor-zoom-in overflow-hidden rounded-lg border-2 bg-foreground/5 transition hover:-translate-y-1 hover:scale-[1.03] focus-visible:outline-2 focus-visible:outline-offset-2 ${
           flashy ? "border-transparent" : "border-foreground/15"
         }`}
         data-flashy={flashy || undefined}
         data-type={card.types?.[0] ?? "trainer"}
       >
         <CardImage src={card.imageUrl} alt={card.name} />
-      </div>
+      </button>
 
       <div className="flex flex-col gap-1">
         <CardName card={card} />

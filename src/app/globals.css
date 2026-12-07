@@ -144,3 +144,8 @@ h2 {
     animation: none;
   }
 }
+
+/* Evita scroll del fondo con el visor abierto */
+html:has(dialog.card-viewer[open]) {
+  overflow: hidden;
+}
