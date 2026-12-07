@@ -16,7 +16,8 @@ npm run sync:m5 # Regenera los datos del set M5 desde TCGdex
 Los sets se guardan como snapshot JSON en `src/features/cards/data/sets/`,
 generados por `scripts/sync-tcgdex-set.mjs` a partir de la base de datos pública de
 [TCGdex](https://github.com/tcgdex/cards-database) (nombres en inglés vía [PokeAPI](https://pokeapi.co)).
-Las imágenes se cargan desde `assets.tcgdex.net`.
+Las imágenes se cargan desde el CDN de Limitless TCG (respaldo: `assets.tcgdex.net`).
+`npm run check:images` revisa cuántas imágenes tiene cada fuente.
 
 ## Estructura
 

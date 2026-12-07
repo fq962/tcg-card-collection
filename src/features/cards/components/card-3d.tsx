@@ -27,7 +27,7 @@ export function Card3D({ card }: { card: Card }) {
         >
           <div className={`${styles.face} ${styles.front}`}>
             <CardImage
-              src={card.imageUrl}
+              sources={card.images}
               alt={card.name}
               sizes="(min-width: 640px) 380px, 80vw"
               priority

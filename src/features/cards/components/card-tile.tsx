@@ -20,7 +20,7 @@ export function CardTile({ card, onSelect }: { card: Card; onSelect?: () => void
         data-flashy={flashy || undefined}
         data-type={card.types?.[0] ?? "trainer"}
       >
-        <CardImage src={card.imageUrl} alt={card.name} />
+        <CardImage sources={card.images} alt={card.name} />
       </button>
 
       <div className="flex flex-col gap-1">

@@ -6,21 +6,25 @@ import { CardsIcon } from "@/components/icons";
 
 const GRID_SIZES = "(min-width: 1024px) 16vw, (min-width: 640px) 33vw, 50vw";
 
-/** Imagen de carta con placeholder si no hay URL o si falla la carga. */
+/**
+ * Imagen de carta. Prueba cada URL de `sources` en orden y pasa a la
+ * siguiente si falla; si ninguna carga muestra un placeholder.
+ */
 export function CardImage({
-  src,
+  sources,
   alt,
   sizes = GRID_SIZES,
   priority,
 }: {
-  src?: string;
+  sources: string[];
   alt: string;
   sizes?: string;
   priority?: boolean;
 }) {
-  const [failed, setFailed] = useState(false);
+  const [index, setIndex] = useState(0);
+  const src = sources[index];
 
-  if (!src || failed) {
+  if (!src) {
     return (
       <div className="flex h-full flex-col items-center justify-center gap-2 text-foreground/40">
         <CardsIcon className="size-8" />
@@ -31,6 +35,7 @@ export function CardImage({
 
   return (
     <Image
+      key={src}
       src={src}
       alt={alt}
       fill
@@ -40,7 +45,7 @@ export function CardImage({
       sizes={sizes}
       draggable={false}
       className="object-cover select-none"
-      onError={() => setFailed(true)}
+      onError={() => setIndex((i) => i + 1)}
     />
   );
 }

@@ -8,6 +8,7 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   images: {
     remotePatterns: [
+      new URL("https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/**"),
       new URL("https://assets.tcgdex.net/**"),
       new URL("https://images.pokemontcg.io/**"),
     ],

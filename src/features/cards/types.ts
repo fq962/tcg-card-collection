@@ -53,5 +53,6 @@ export interface Card {
   /** Texto de rareza tal cual viene de la fuente, si no se pudo normalizar */
   rarityLabel?: string;
   types?: PokemonType[];
-  imageUrl?: string;
+  /** URLs de imagen en orden de preferencia (se usa la primera que cargue) */
+  images: string[];
 }

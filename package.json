@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "sync:m5": "node scripts/sync-tcgdex-set.mjs M M5 src/features/cards/data/sets/m5-abyss-eye.json"
+    "sync:m5": "node scripts/sync-tcgdex-set.mjs M M5 src/features/cards/data/sets/m5-abyss-eye.json",
+    "check:images": "node scripts/check-card-images.mjs src/features/cards/data/sets/m5-abyss-eye.json M"
   },
   "dependencies": {
     "next": "16.5.1",

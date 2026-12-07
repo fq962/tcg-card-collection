@@ -1,4 +1,5 @@
 import type { Card, CardCategory, CardSet } from "../types";
+import { japaneseCardImageSources } from "../utils/image-sources";
 import { normalizeRarity, normalizeTypes } from "../utils/normalize";
 import snapshot from "./sets/m5-abyss-eye.json";
 
@@ -30,5 +31,5 @@ export const abyssEyeM5Cards: Card[] = snapshot.cards.map((c) => ({
   rarity: normalizeRarity(c.rarity),
   rarityLabel: c.rarity,
   types: normalizeTypes(c.types),
-  imageUrl: c.imageUrl,
+  images: japaneseCardImageSources("M", snapshot.set.id, c.localId),
 }));

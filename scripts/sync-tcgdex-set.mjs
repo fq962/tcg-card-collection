@@ -23,7 +23,6 @@ const REPO = "tcgdex/cards-database";
 const BRANCH = "master";
 const RAW = `https://raw.githubusercontent.com/${REPO}/${BRANCH}/data-asia/${serie}`;
 const CONTENTS = `https://api.github.com/repos/${REPO}/contents/data-asia/${serie}/${setId}?ref=${BRANCH}`;
-const ASSETS = `https://assets.tcgdex.net/ja/${serie}/${setId}`;
 
 async function get(url, as = "text") {
   const res = await fetch(url, { signal: AbortSignal.timeout(20_000) });
@@ -135,7 +134,6 @@ const cards = parsed.map((c) => ({
   dexId: c.dexId,
   hp: c.hp,
   illustrator: c.illustrator,
-  imageUrl: `${ASSETS}/${c.localId}/high.webp`,
 }));
 
 const snapshot = {
