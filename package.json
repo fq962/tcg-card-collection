@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "sync:m5": "node scripts/sync-tcgdex-set.mjs M M5 src/features/cards/data/sets/m5-abyss-eye.json src/features/cards/data/sets/m5-abyss-eye.names.json",
-    "check:images": "node scripts/check-card-images.mjs src/features/cards/data/sets/m5-abyss-eye.json M"
+    "check:images": "node scripts/check-card-images.mjs",
+    "sync:m2a": "node scripts/sync-tcgdex-set.mjs M M2a src/features/cards/data/sets/m2a-mega-dream-ex.json src/features/cards/data/sets/m2a-mega-dream-ex.names.json"
   },
   "dependencies": {
     "next": "16.5.1",

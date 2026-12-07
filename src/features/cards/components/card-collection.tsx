@@ -1,18 +1,18 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import type { Card, RarityCode } from "../types";
-import { countByRarity } from "../utils/rarity";
+import type { Card } from "../types";
+import { countByRarity, rarityKey, type RarityFilterKey } from "../utils/rarity";
 import { CardGrid } from "./card-grid";
 import { RarityFilter } from "./rarity-filter";
 
 /** Cuadrícula de cartas con filtro por rareza. */
 export function CardCollection({ cards }: { cards: Card[] }) {
-  const [rarities, setRarities] = useState<Set<RarityCode>>(new Set());
+  const [rarities, setRarities] = useState<Set<RarityFilterKey>>(new Set());
 
   const options = useMemo(() => countByRarity(cards), [cards]);
   const visible = useMemo(
-    () => (rarities.size === 0 ? cards : cards.filter((c) => c.rarity && rarities.has(c.rarity))),
+    () => (rarities.size === 0 ? cards : cards.filter((c) => rarities.has(rarityKey(c)))),
     [cards, rarities],
   );
 

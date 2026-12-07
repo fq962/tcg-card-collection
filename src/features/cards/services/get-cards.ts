@@ -1,6 +1,6 @@
-import { abyssEyeM5Cards } from "../data/abyss-eye-m5";
+import { SETS, type SetCode } from "../data/sets";
 import type { Card } from "../types";
 
-export async function getAbyssEyeM5Cards(): Promise<Card[]> {
-  return abyssEyeM5Cards;
+export async function getSetCards(code: SetCode): Promise<Card[]> {
+  return SETS[code].cards;
 }

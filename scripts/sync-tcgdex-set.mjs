@@ -142,7 +142,7 @@ const cards = parsed.map((c) => ({
 const snapshot = {
   source: `https://github.com/${REPO}/tree/${BRANCH}/data-asia/${serie}/${setId}`,
   syncedAt: new Date().toISOString().slice(0, 10),
-  set: { id: setId, nameJa: setNameJa, releaseDate, official, total: cards.length },
+  set: { id: setId, serie, nameJa: setNameJa, releaseDate, official, total: cards.length },
   cards,
 };
 

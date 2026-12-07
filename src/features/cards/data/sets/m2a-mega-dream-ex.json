@@ -1,0 +1,3711 @@
+{
+  "source": "https://github.com/tcgdex/cards-database/tree/master/data-asia/M/M2a",
+  "syncedAt": "2026-12-07",
+  "set": {
+    "id": "M2a",
+    "serie": "M",
+    "nameJa": "MEGAドリームex",
+    "releaseDate": "2025-11-28",
+    "official": 193,
+    "total": 250
+  },
+  "cards": [
+    {
+      "localId": "001",
+      "number": "001/193",
+      "name": "Ethan's Pinsir",
+      "nameJa": "ヒビキのカイロス",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Grass"
+      ],
+      "dexId": [
+        127
+      ],
+      "hp": 120,
+      "illustrator": "GIDORA"
+    },
+    {
+      "localId": "002",
+      "number": "002/193",
+      "name": "Yanma",
+      "nameJa": "ヤンヤンマ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Grass"
+      ],
+      "dexId": [
+        193
+      ],
+      "hp": 70,
+      "illustrator": "svlt"
+    },
+    {
+      "localId": "003",
+      "number": "003/193",
+      "name": "Yanmega ex",
+      "nameJa": "メガヤンマex",
+      "category": "Pokemon",
+      "rarity": "Double rare",
+      "types": [
+        "Grass"
+      ],
+      "dexId": [
+        469
+      ],
+      "hp": 280,
+      "illustrator": "takuyoa"
+    },
+    {
+      "localId": "004",
+      "number": "004/193",
+      "name": "Wurmple",
+      "nameJa": "ケムッソ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Grass"
+      ],
+      "dexId": [
+        265
+      ],
+      "hp": 60,
+      "illustrator": "USGMEN"
+    },
+    {
+      "localId": "005",
+      "number": "005/193",
+      "name": "Silcoon",
+      "nameJa": "カラサリス",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Grass"
+      ],
+      "dexId": [
+        266
+      ],
+      "hp": 90,
+      "illustrator": "Eri Yamaki"
+    },
+    {
+      "localId": "006",
+      "number": "006/193",
+      "name": "Beautifly",
+      "nameJa": "アゲハント",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Grass"
+      ],
+      "dexId": [
+        267
+      ],
+      "hp": 130,
+      "illustrator": "Narumi Sato"
+    },
+    {
+      "localId": "007",
+      "number": "007/193",
+      "name": "Cascoon",
+      "nameJa": "マユルド",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Grass"
+      ],
+      "dexId": [
+        268
+      ],
+      "hp": 90,
+      "illustrator": "June"
+    },
+    {
+      "localId": "008",
+      "number": "008/193",
+      "name": "Dustox",
+      "nameJa": "ドクケイル",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Grass"
+      ],
+      "dexId": [
+        269
+      ],
+      "hp": 140,
+      "illustrator": "kamonabe"
+    },
+    {
+      "localId": "009",
+      "number": "009/193",
+      "name": "Cynthia's Roselia",
+      "nameJa": "シロナのロゼリア",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Grass"
+      ],
+      "dexId": [
+        315
+      ],
+      "hp": 70,
+      "illustrator": "nisimono"
+    },
+    {
+      "localId": "010",
+      "number": "010/193",
+      "name": "Cynthia's Roserade",
+      "nameJa": "シロナのロズレイド",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Grass"
+      ],
+      "dexId": [
+        407
+      ],
+      "hp": 130,
+      "illustrator": "En Morikura"
+    },
+    {
+      "localId": "011",
+      "number": "011/193",
+      "name": "Budew",
+      "nameJa": "スボミー",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Grass"
+      ],
+      "dexId": [
+        406
+      ],
+      "hp": 30,
+      "illustrator": "Yoriyuki Ikegami"
+    },
+    {
+      "localId": "012",
+      "number": "012/193",
+      "name": "Shaymin",
+      "nameJa": "シェイミ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Grass"
+      ],
+      "dexId": [
+        492
+      ],
+      "hp": 80,
+      "illustrator": "tono"
+    },
+    {
+      "localId": "013",
+      "number": "013/193",
+      "name": "Dwebble",
+      "nameJa": "イシズマイ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Grass"
+      ],
+      "dexId": [
+        557
+      ],
+      "hp": 70,
+      "illustrator": "Kanami Ogata"
+    },
+    {
+      "localId": "014",
+      "number": "014/193",
+      "name": "Crustle",
+      "nameJa": "イワパレス",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Grass"
+      ],
+      "dexId": [
+        558
+      ],
+      "hp": 150,
+      "illustrator": "Po-Suzuki"
+    },
+    {
+      "localId": "015",
+      "number": "015/193",
+      "name": "Team Rocket's Tarountula",
+      "nameJa": "ロケット団のタマンチュラ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Grass"
+      ],
+      "dexId": [
+        917
+      ],
+      "hp": 50,
+      "illustrator": "Saboteri"
+    },
+    {
+      "localId": "016",
+      "number": "016/193",
+      "name": "Team Rocket's Spidops",
+      "nameJa": "ロケット団のワナイダー",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Grass"
+      ],
+      "dexId": [
+        918
+      ],
+      "hp": 130,
+      "illustrator": "Taiga Kasai"
+    },
+    {
+      "localId": "017",
+      "number": "017/193",
+      "name": "Teal Mask Ogerpon ex",
+      "nameJa": "オーガポン みどりのめんex",
+      "category": "Pokemon",
+      "rarity": "Double rare",
+      "types": [
+        "Grass"
+      ],
+      "dexId": [
+        1017
+      ],
+      "hp": 210,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "localId": "018",
+      "number": "018/193",
+      "name": "Ethan's Slugma",
+      "nameJa": "ヒビキのマグマッグ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Fire"
+      ],
+      "dexId": [
+        218
+      ],
+      "hp": 80,
+      "illustrator": "Sanosuke Sakuma"
+    },
+    {
+      "localId": "019",
+      "number": "019/193",
+      "name": "Ethan's Magcargo",
+      "nameJa": "ヒビキのマグカルゴ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Fire"
+      ],
+      "dexId": [
+        219
+      ],
+      "hp": 130,
+      "illustrator": "kodama"
+    },
+    {
+      "localId": "020",
+      "number": "020/193",
+      "name": "Entei",
+      "nameJa": "エンテイ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Fire"
+      ],
+      "dexId": [
+        244
+      ],
+      "hp": 140,
+      "illustrator": "Kazumasa Yasukuni"
+    },
+    {
+      "localId": "021",
+      "number": "021/193",
+      "name": "Ethan's Ho-Oh ex",
+      "nameJa": "ヒビキのホウオウex",
+      "category": "Pokemon",
+      "rarity": "Double rare",
+      "types": [
+        "Fire"
+      ],
+      "dexId": [
+        250
+      ],
+      "hp": 230,
+      "illustrator": "aky CG Works"
+    },
+    {
+      "localId": "022",
+      "number": "022/193",
+      "name": "Numel",
+      "nameJa": "ドンメル",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Fire"
+      ],
+      "dexId": [
+        322
+      ],
+      "hp": 80,
+      "illustrator": "Ounishi"
+    },
+    {
+      "localId": "023",
+      "number": "023/193",
+      "name": "Camerupt",
+      "nameJa": "バクーダ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Fire"
+      ],
+      "dexId": [
+        323
+      ],
+      "hp": 140,
+      "illustrator": "Minahamu"
+    },
+    {
+      "localId": "024",
+      "number": "024/193",
+      "name": "Tepig",
+      "nameJa": "ポカブ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Fire"
+      ],
+      "dexId": [
+        498
+      ],
+      "hp": 70,
+      "illustrator": "Teeziro"
+    },
+    {
+      "localId": "025",
+      "number": "025/193",
+      "name": "Pignite",
+      "nameJa": "チャオブー",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Fire"
+      ],
+      "dexId": [
+        499
+      ],
+      "hp": 110,
+      "illustrator": "Teeziro"
+    },
+    {
+      "localId": "026",
+      "number": "026/193",
+      "name": "Emboar",
+      "nameJa": "エンブオー",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Fire"
+      ],
+      "dexId": [
+        500
+      ],
+      "hp": 180,
+      "illustrator": "Teeziro"
+    },
+    {
+      "localId": "027",
+      "number": "027/193",
+      "name": "N's Darumaka",
+      "nameJa": "Nのダルマッカ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Fire"
+      ],
+      "dexId": [
+        554
+      ],
+      "hp": 80,
+      "illustrator": "Gemi"
+    },
+    {
+      "localId": "028",
+      "number": "028/193",
+      "name": "N's Darmanitan",
+      "nameJa": "Nのヒヒダルマ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Fire"
+      ],
+      "dexId": [
+        555
+      ],
+      "hp": 140,
+      "illustrator": "Takeshi Nakamura"
+    },
+    {
+      "localId": "029",
+      "number": "029/193",
+      "name": "Reshiram ex",
+      "nameJa": "レシラムex",
+      "category": "Pokemon",
+      "rarity": "Double rare",
+      "types": [
+        "Fire"
+      ],
+      "dexId": [
+        643
+      ],
+      "hp": 230,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "localId": "030",
+      "number": "030/193",
+      "name": "Charcadet",
+      "nameJa": "カルボウ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Fire"
+      ],
+      "dexId": [
+        935
+      ],
+      "hp": 70,
+      "illustrator": "Kariya"
+    },
+    {
+      "localId": "031",
+      "number": "031/193",
+      "name": "Ceruledge ex",
+      "nameJa": "ソウブレイズex",
+      "category": "Pokemon",
+      "rarity": "Double rare",
+      "types": [
+        "Fire"
+      ],
+      "dexId": [
+        937
+      ],
+      "hp": 270,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "localId": "032",
+      "number": "032/193",
+      "name": "Psyduck",
+      "nameJa": "コダック",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Water"
+      ],
+      "dexId": [
+        54
+      ],
+      "hp": 70,
+      "illustrator": "Jiro Sasumo"
+    },
+    {
+      "localId": "033",
+      "number": "033/193",
+      "name": "Golduck",
+      "nameJa": "ゴルダック",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Water"
+      ],
+      "dexId": [
+        55
+      ],
+      "hp": 120,
+      "illustrator": "Jiro Sasumo"
+    },
+    {
+      "localId": "034",
+      "number": "034/193",
+      "name": "Team Rocket's Articuno",
+      "nameJa": "ロケット団のフリーザー",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Water"
+      ],
+      "dexId": [
+        144
+      ],
+      "hp": 120,
+      "illustrator": "Mitsuhiro Arita"
+    },
+    {
+      "localId": "035",
+      "number": "035/193",
+      "name": "Snorunt",
+      "nameJa": "ユキワラシ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Water"
+      ],
+      "dexId": [
+        361
+      ],
+      "hp": 70,
+      "illustrator": "Wintr Wandr"
+    },
+    {
+      "localId": "036",
+      "number": "036/193",
+      "name": "Mega Froslass ex",
+      "nameJa": "メガユキメノコex",
+      "category": "Pokemon",
+      "rarity": "Double rare",
+      "types": [
+        "Water"
+      ],
+      "dexId": [
+        478
+      ],
+      "hp": 310,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "localId": "037",
+      "number": "037/193",
+      "name": "N's Vanillite",
+      "nameJa": "Nのバニプッチ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Water"
+      ],
+      "dexId": [
+        582
+      ],
+      "hp": 60,
+      "illustrator": "yuu"
+    },
+    {
+      "localId": "038",
+      "number": "038/193",
+      "name": "N's Vanillish",
+      "nameJa": "Nのバニリッチ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Water"
+      ],
+      "dexId": [
+        583
+      ],
+      "hp": 100,
+      "illustrator": "kirisAki"
+    },
+    {
+      "localId": "039",
+      "number": "039/193",
+      "name": "N's Vanilluxe",
+      "nameJa": "Nのバイバニラ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Water"
+      ],
+      "dexId": [
+        584
+      ],
+      "hp": 150,
+      "illustrator": "imoniii"
+    },
+    {
+      "localId": "040",
+      "number": "040/193",
+      "name": "Snom",
+      "nameJa": "ユキハミ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Water"
+      ],
+      "dexId": [
+        872
+      ],
+      "hp": 50,
+      "illustrator": "Izucch"
+    },
+    {
+      "localId": "041",
+      "number": "041/193",
+      "name": "Frosmoth",
+      "nameJa": "モスノウ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Water"
+      ],
+      "dexId": [
+        873
+      ],
+      "hp": 110,
+      "illustrator": "cochi8i"
+    },
+    {
+      "localId": "042",
+      "number": "042/193",
+      "name": "Glastrier",
+      "nameJa": "ブリザポス",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Water"
+      ],
+      "dexId": [
+        896
+      ],
+      "hp": 130,
+      "illustrator": "mashu"
+    },
+    {
+      "localId": "043",
+      "number": "043/193",
+      "name": "Chien-Pao",
+      "nameJa": "パオジアン",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Water"
+      ],
+      "dexId": [
+        1002
+      ],
+      "hp": 120,
+      "illustrator": "toi8"
+    },
+    {
+      "localId": "044",
+      "number": "044/193",
+      "name": "Pikachu ex",
+      "nameJa": "ピカチュウex",
+      "category": "Pokemon",
+      "rarity": "Double rare",
+      "types": [
+        "Lightning"
+      ],
+      "dexId": [
+        25
+      ],
+      "hp": 200,
+      "illustrator": "aky CG Works"
+    },
+    {
+      "localId": "045",
+      "number": "045/193",
+      "name": "Magnemite",
+      "nameJa": "コイル",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Lightning"
+      ],
+      "dexId": [
+        81
+      ],
+      "hp": 60,
+      "illustrator": "Hoshino KURO"
+    },
+    {
+      "localId": "046",
+      "number": "046/193",
+      "name": "Magneton",
+      "nameJa": "レアコイル",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Lightning"
+      ],
+      "dexId": [
+        82
+      ],
+      "hp": 100,
+      "illustrator": "Shinya Mizuno"
+    },
+    {
+      "localId": "047",
+      "number": "047/193",
+      "name": "Tynamo",
+      "nameJa": "シビシラス",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Lightning"
+      ],
+      "dexId": [
+        602
+      ],
+      "hp": 40,
+      "illustrator": "Jerky"
+    },
+    {
+      "localId": "048",
+      "number": "048/193",
+      "name": "Eelektrik",
+      "nameJa": "シビビール",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Lightning"
+      ],
+      "dexId": [
+        603
+      ],
+      "hp": 90,
+      "illustrator": "Jerky"
+    },
+    {
+      "localId": "049",
+      "number": "049/193",
+      "name": "Mega Eelektross ex",
+      "nameJa": "メガシビルドンex",
+      "category": "Pokemon",
+      "rarity": "Double rare",
+      "types": [
+        "Lightning"
+      ],
+      "dexId": [
+        604
+      ],
+      "hp": 350,
+      "illustrator": "takuyoa"
+    },
+    {
+      "localId": "050",
+      "number": "050/193",
+      "name": "Stunfisk",
+      "nameJa": "マッギョ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Lightning"
+      ],
+      "dexId": [
+        618
+      ],
+      "hp": 110,
+      "illustrator": "Tetsu Kayama"
+    },
+    {
+      "localId": "051",
+      "number": "051/193",
+      "name": "Zekrom ex",
+      "nameJa": "ゼクロムex",
+      "category": "Pokemon",
+      "rarity": "Double rare",
+      "types": [
+        "Lightning"
+      ],
+      "dexId": [
+        644
+      ],
+      "hp": 230,
+      "illustrator": "takuyoa"
+    },
+    {
+      "localId": "052",
+      "number": "052/193",
+      "name": "Helioptile",
+      "nameJa": "エリキテル",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Lightning"
+      ],
+      "dexId": [
+        694
+      ],
+      "hp": 70,
+      "illustrator": "Tika Matsuno"
+    },
+    {
+      "localId": "053",
+      "number": "053/193",
+      "name": "Heliolisk",
+      "nameJa": "エレザード",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Lightning"
+      ],
+      "dexId": [
+        695
+      ],
+      "hp": 120,
+      "illustrator": "svlt"
+    },
+    {
+      "localId": "054",
+      "number": "054/193",
+      "name": "Tapu Koko",
+      "nameJa": "カプ・コケコ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Lightning"
+      ],
+      "dexId": [
+        785
+      ],
+      "hp": 120,
+      "illustrator": "Anesaki Dynamic"
+    },
+    {
+      "localId": "055",
+      "number": "055/193",
+      "name": "Zeraora",
+      "nameJa": "ゼラオラ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Lightning"
+      ],
+      "dexId": [
+        807
+      ],
+      "hp": 100,
+      "illustrator": "Ryuta Fuse"
+    },
+    {
+      "localId": "056",
+      "number": "056/193",
+      "name": "Iono's Tadbulb",
+      "nameJa": "ナンジャモのズピカ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Lightning"
+      ],
+      "dexId": [
+        938
+      ],
+      "hp": 60,
+      "illustrator": "kurumitsu"
+    },
+    {
+      "localId": "057",
+      "number": "057/193",
+      "name": "Iono's Bellibolt ex",
+      "nameJa": "ナンジャモのハラバリーex",
+      "category": "Pokemon",
+      "rarity": "Double rare",
+      "types": [
+        "Lightning"
+      ],
+      "dexId": [
+        939
+      ],
+      "hp": 280,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "localId": "058",
+      "number": "058/193",
+      "name": "Iono's Wattrel",
+      "nameJa": "ナンジャモのカイデン",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Lightning"
+      ],
+      "dexId": [
+        940
+      ],
+      "hp": 60,
+      "illustrator": "Akira Komayama"
+    },
+    {
+      "localId": "059",
+      "number": "059/193",
+      "name": "Iono's Kilowattrel",
+      "nameJa": "ナンジャモのタイカイデン",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Lightning"
+      ],
+      "dexId": [
+        941
+      ],
+      "hp": 120,
+      "illustrator": "DOM"
+    },
+    {
+      "localId": "060",
+      "number": "060/193",
+      "name": "Lillie's Clefairy ex",
+      "nameJa": "リーリエのピッピex",
+      "category": "Pokemon",
+      "rarity": "Double rare",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        35
+      ],
+      "hp": 190,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "localId": "061",
+      "number": "061/193",
+      "name": "Team Rocket's Exeggcute",
+      "nameJa": "ロケット団のタマタマ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        102
+      ],
+      "hp": 60,
+      "illustrator": "Gapao"
+    },
+    {
+      "localId": "062",
+      "number": "062/193",
+      "name": "Team Rocket's Exeggutor",
+      "nameJa": "ロケット団のナッシー",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        103
+      ],
+      "hp": 140,
+      "illustrator": "Ryuta Fuse"
+    },
+    {
+      "localId": "063",
+      "number": "063/193",
+      "name": "Team Rocket's Mewtwo ex",
+      "nameJa": "ロケット団のミュウツーex",
+      "category": "Pokemon",
+      "rarity": "Double rare",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        150
+      ],
+      "hp": 280,
+      "illustrator": "aky CG Works"
+    },
+    {
+      "localId": "064",
+      "number": "064/193",
+      "name": "Togepi",
+      "nameJa": "トゲピー",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        175
+      ],
+      "hp": 50,
+      "illustrator": "Yoko Hishida"
+    },
+    {
+      "localId": "065",
+      "number": "065/193",
+      "name": "Togetic",
+      "nameJa": "トゲチック",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        176
+      ],
+      "hp": 90,
+      "illustrator": "Teeziro"
+    },
+    {
+      "localId": "066",
+      "number": "066/193",
+      "name": "Togekiss",
+      "nameJa": "トゲキッス",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        468
+      ],
+      "hp": 140,
+      "illustrator": "Narano"
+    },
+    {
+      "localId": "067",
+      "number": "067/193",
+      "name": "Misdreavus",
+      "nameJa": "ムウマ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        200
+      ],
+      "hp": 60,
+      "illustrator": "Kazuhisa Uragami"
+    },
+    {
+      "localId": "068",
+      "number": "068/193",
+      "name": "Mismagius",
+      "nameJa": "ムウマージ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        429
+      ],
+      "hp": 110,
+      "illustrator": "nisimono"
+    },
+    {
+      "localId": "069",
+      "number": "069/193",
+      "name": "Ralts",
+      "nameJa": "ラルトス",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        280
+      ],
+      "hp": 70,
+      "illustrator": "Terada Tera"
+    },
+    {
+      "localId": "070",
+      "number": "070/193",
+      "name": "Kirlia",
+      "nameJa": "キルリア",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        281
+      ],
+      "hp": 100,
+      "illustrator": "satoma"
+    },
+    {
+      "localId": "071",
+      "number": "071/193",
+      "name": "Mega Gardevoir ex",
+      "nameJa": "メガサーナイトex",
+      "category": "Pokemon",
+      "rarity": "Double rare",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        282
+      ],
+      "hp": 360,
+      "illustrator": "takuyoa"
+    },
+    {
+      "localId": "072",
+      "number": "072/193",
+      "name": "Duskull",
+      "nameJa": "ヨマワル",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        355
+      ],
+      "hp": 60,
+      "illustrator": "IKEDA Saki"
+    },
+    {
+      "localId": "073",
+      "number": "073/193",
+      "name": "Dusclops",
+      "nameJa": "サマヨール",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        356
+      ],
+      "hp": 90,
+      "illustrator": "Aya Kusube"
+    },
+    {
+      "localId": "074",
+      "number": "074/193",
+      "name": "Dusknoir",
+      "nameJa": "ヨノワール",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        477
+      ],
+      "hp": 160,
+      "illustrator": "danciao"
+    },
+    {
+      "localId": "075",
+      "number": "075/193",
+      "name": "Latias ex",
+      "nameJa": "ラティアスex",
+      "category": "Pokemon",
+      "rarity": "Double rare",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        380
+      ],
+      "hp": 210,
+      "illustrator": "takuyoa"
+    },
+    {
+      "localId": "076",
+      "number": "076/193",
+      "name": "Rotom",
+      "nameJa": "ロトム",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        479
+      ],
+      "hp": 60,
+      "illustrator": "mingo"
+    },
+    {
+      "localId": "077",
+      "number": "077/193",
+      "name": "Hop's Phantump",
+      "nameJa": "ホップのボクレー",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        708
+      ],
+      "hp": 70,
+      "illustrator": "tono"
+    },
+    {
+      "localId": "078",
+      "number": "078/193",
+      "name": "Hop's Trevenant",
+      "nameJa": "ホップのオーロット",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        709
+      ],
+      "hp": 140,
+      "illustrator": "matazo"
+    },
+    {
+      "localId": "079",
+      "number": "079/193",
+      "name": "Team Rocket's Mimikyu",
+      "nameJa": "ロケット団のミミッキュ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        778
+      ],
+      "hp": 60,
+      "illustrator": "DOM"
+    },
+    {
+      "localId": "080",
+      "number": "080/193",
+      "name": "Spectrier",
+      "nameJa": "レイスポス",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        897
+      ],
+      "hp": 120,
+      "illustrator": "Taiga Kasai"
+    },
+    {
+      "localId": "081",
+      "number": "081/193",
+      "name": "Munkidori",
+      "nameJa": "マシマシラ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        1015
+      ],
+      "hp": 110,
+      "illustrator": "kodama"
+    },
+    {
+      "localId": "082",
+      "number": "082/193",
+      "name": "Team Rocket's Diglett",
+      "nameJa": "ロケット団のディグダ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Fighting"
+      ],
+      "dexId": [
+        50
+      ],
+      "hp": 60,
+      "illustrator": "Yuriko Akase"
+    },
+    {
+      "localId": "083",
+      "number": "083/193",
+      "name": "Team Rocket's Dugtrio",
+      "nameJa": "ロケット団のダグトリオ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Fighting"
+      ],
+      "dexId": [
+        51
+      ],
+      "hp": 100,
+      "illustrator": "KEIICHIRO ITO"
+    },
+    {
+      "localId": "084",
+      "number": "084/193",
+      "name": "Meditite",
+      "nameJa": "アサナン",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Fighting"
+      ],
+      "dexId": [
+        307
+      ],
+      "hp": 70,
+      "illustrator": "Lee HyunJung"
+    },
+    {
+      "localId": "085",
+      "number": "085/193",
+      "name": "Medicham",
+      "nameJa": "チャーレム",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Fighting"
+      ],
+      "dexId": [
+        308
+      ],
+      "hp": 120,
+      "illustrator": "GIDORA"
+    },
+    {
+      "localId": "086",
+      "number": "086/193",
+      "name": "Lunatone",
+      "nameJa": "ルナトーン",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Fighting"
+      ],
+      "dexId": [
+        337
+      ],
+      "hp": 110,
+      "illustrator": "Ounishi"
+    },
+    {
+      "localId": "087",
+      "number": "087/193",
+      "name": "Solrock",
+      "nameJa": "ソルロック",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Fighting"
+      ],
+      "dexId": [
+        338
+      ],
+      "hp": 110,
+      "illustrator": "Whisker"
+    },
+    {
+      "localId": "088",
+      "number": "088/193",
+      "name": "Cynthia's Gible",
+      "nameJa": "シロナのフカマル",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Fighting"
+      ],
+      "dexId": [
+        443
+      ],
+      "hp": 70,
+      "illustrator": "Tomomi Ozaki"
+    },
+    {
+      "localId": "089",
+      "number": "089/193",
+      "name": "Cynthia's Gabite",
+      "nameJa": "シロナのガバイト",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Fighting"
+      ],
+      "dexId": [
+        444
+      ],
+      "hp": 100,
+      "illustrator": "Taira Akitsu"
+    },
+    {
+      "localId": "090",
+      "number": "090/193",
+      "name": "Cynthia's Garchomp ex",
+      "nameJa": "シロナのガブリアスex",
+      "category": "Pokemon",
+      "rarity": "Double rare",
+      "types": [
+        "Fighting"
+      ],
+      "dexId": [
+        445
+      ],
+      "hp": 330,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "localId": "091",
+      "number": "091/193",
+      "name": "Riolu",
+      "nameJa": "リオル",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Fighting"
+      ],
+      "dexId": [
+        447
+      ],
+      "hp": 80,
+      "illustrator": "hncl"
+    },
+    {
+      "localId": "092",
+      "number": "092/193",
+      "name": "Mega Lucario ex",
+      "nameJa": "メガルカリオex",
+      "category": "Pokemon",
+      "rarity": "Double rare",
+      "types": [
+        "Fighting"
+      ],
+      "dexId": [
+        448
+      ],
+      "hp": 340,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "localId": "093",
+      "number": "093/193",
+      "name": "Pancham",
+      "nameJa": "ヤンチャム",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Fighting"
+      ],
+      "dexId": [
+        674
+      ],
+      "hp": 70,
+      "illustrator": "Minato"
+    },
+    {
+      "localId": "094",
+      "number": "094/193",
+      "name": "Mega Hawlucha ex",
+      "nameJa": "メガルチャブルex",
+      "category": "Pokemon",
+      "rarity": "Double rare",
+      "types": [
+        "Fighting"
+      ],
+      "dexId": [
+        701
+      ],
+      "hp": 250,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "localId": "095",
+      "number": "095/193",
+      "name": "Rolycoly",
+      "nameJa": "タンドン",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Fighting"
+      ],
+      "dexId": [
+        837
+      ],
+      "hp": 80,
+      "illustrator": "Kurata So"
+    },
+    {
+      "localId": "096",
+      "number": "096/193",
+      "name": "Carkol",
+      "nameJa": "トロッゴン",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Fighting"
+      ],
+      "dexId": [
+        838
+      ],
+      "hp": 110,
+      "illustrator": "Apios"
+    },
+    {
+      "localId": "097",
+      "number": "097/193",
+      "name": "Coalossal",
+      "nameJa": "セキタンザン",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Fighting"
+      ],
+      "dexId": [
+        839
+      ],
+      "hp": 180,
+      "illustrator": "Nisota Niso"
+    },
+    {
+      "localId": "098",
+      "number": "098/193",
+      "name": "Okidogi",
+      "nameJa": "イイネイヌ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Fighting"
+      ],
+      "dexId": [
+        1014
+      ],
+      "hp": 140,
+      "illustrator": "Mitsuhiro Arita"
+    },
+    {
+      "localId": "099",
+      "number": "099/193",
+      "name": "Team Rocket's Zubat",
+      "nameJa": "ロケット団のズバット",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        41
+      ],
+      "hp": 50,
+      "illustrator": "toi8"
+    },
+    {
+      "localId": "100",
+      "number": "100/193",
+      "name": "Team Rocket's Golbat",
+      "nameJa": "ロケット団のゴルバット",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        42
+      ],
+      "hp": 80,
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "localId": "101",
+      "number": "101/193",
+      "name": "Team Rocket's Crobat ex",
+      "nameJa": "ロケット団のクロバットex",
+      "category": "Pokemon",
+      "rarity": "Double rare",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        169
+      ],
+      "hp": 310,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "localId": "102",
+      "number": "102/193",
+      "name": "Team Rocket's Murkrow",
+      "nameJa": "ロケット団のヤミカラス",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        198
+      ],
+      "hp": 80,
+      "illustrator": "Mugi Hamada"
+    },
+    {
+      "localId": "103",
+      "number": "103/193",
+      "name": "Team Rocket's Honchkrow",
+      "nameJa": "ロケット団のドンカラス",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        430
+      ],
+      "hp": 130,
+      "illustrator": "hncl"
+    },
+    {
+      "localId": "104",
+      "number": "104/193",
+      "name": "Team Rocket's Sneasel",
+      "nameJa": "ロケット団のニューラ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        215
+      ],
+      "hp": 80,
+      "illustrator": "GIDORA"
+    },
+    {
+      "localId": "105",
+      "number": "105/193",
+      "name": "Galarian Zigzagoon",
+      "nameJa": "ガラル ジグザグマ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        263
+      ],
+      "hp": 70,
+      "illustrator": "osare"
+    },
+    {
+      "localId": "106",
+      "number": "106/193",
+      "name": "Galarian Linoone",
+      "nameJa": "ガラル マッスグマ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        264
+      ],
+      "hp": 90,
+      "illustrator": "Tomowaka"
+    },
+    {
+      "localId": "107",
+      "number": "107/193",
+      "name": "Galarian Obstagoon",
+      "nameJa": "ガラル タチフサグマ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        862
+      ],
+      "hp": 170,
+      "illustrator": "Dsuke"
+    },
+    {
+      "localId": "108",
+      "number": "108/193",
+      "name": "Cynthia's Spiritomb",
+      "nameJa": "シロナのミカルゲ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        442
+      ],
+      "hp": 70,
+      "illustrator": "satoma"
+    },
+    {
+      "localId": "109",
+      "number": "109/193",
+      "name": "Scraggy",
+      "nameJa": "ズルッグ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        559
+      ],
+      "hp": 80,
+      "illustrator": "Shimaris Yukichi"
+    },
+    {
+      "localId": "110",
+      "number": "110/193",
+      "name": "Mega Scrafty ex",
+      "nameJa": "メガズルズキンex",
+      "category": "Pokemon",
+      "rarity": "Double rare",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        560
+      ],
+      "hp": 330,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "localId": "111",
+      "number": "111/193",
+      "name": "N's Zorua",
+      "nameJa": "Nのゾロア",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        570
+      ],
+      "hp": 70,
+      "illustrator": "Jiro Sasumo"
+    },
+    {
+      "localId": "112",
+      "number": "112/193",
+      "name": "N's Zoroark ex",
+      "nameJa": "Nのゾロアークex",
+      "category": "Pokemon",
+      "rarity": "Double rare",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        571
+      ],
+      "hp": 280,
+      "illustrator": "takuyoa"
+    },
+    {
+      "localId": "113",
+      "number": "113/193",
+      "name": "Pangoro",
+      "nameJa": "ゴロンダ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        675
+      ],
+      "hp": 140,
+      "illustrator": "takashi shiraishi"
+    },
+    {
+      "localId": "114",
+      "number": "114/193",
+      "name": "Fezandipiti ex",
+      "nameJa": "キチキギスex",
+      "category": "Pokemon",
+      "rarity": "Double rare",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        1016
+      ],
+      "hp": 210,
+      "illustrator": "takuyoa"
+    },
+    {
+      "localId": "115",
+      "number": "115/193",
+      "name": "Pecharunt",
+      "nameJa": "モモワロウ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        1025
+      ],
+      "hp": 80,
+      "illustrator": "IKEDA Saki"
+    },
+    {
+      "localId": "116",
+      "number": "116/193",
+      "name": "Pawniard",
+      "nameJa": "コマタナ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Metal"
+      ],
+      "dexId": [
+        624
+      ],
+      "hp": 70,
+      "illustrator": "Yuya Oka"
+    },
+    {
+      "localId": "117",
+      "number": "117/193",
+      "name": "Bisharp",
+      "nameJa": "キリキザン",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Metal"
+      ],
+      "dexId": [
+        625
+      ],
+      "hp": 120,
+      "illustrator": "Scav"
+    },
+    {
+      "localId": "118",
+      "number": "118/193",
+      "name": "Kingambit",
+      "nameJa": "ドドゲザン",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Metal"
+      ],
+      "dexId": [
+        983
+      ],
+      "hp": 170,
+      "illustrator": "Teeziro"
+    },
+    {
+      "localId": "119",
+      "number": "119/193",
+      "name": "Genesect ex",
+      "nameJa": "ゲノセクトex",
+      "category": "Pokemon",
+      "rarity": "Double rare",
+      "types": [
+        "Metal"
+      ],
+      "dexId": [
+        649
+      ],
+      "hp": 220,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "localId": "120",
+      "number": "120/193",
+      "name": "Magearna",
+      "nameJa": "マギアナ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Metal"
+      ],
+      "dexId": [
+        801
+      ],
+      "hp": 90,
+      "illustrator": "rika"
+    },
+    {
+      "localId": "121",
+      "number": "121/193",
+      "name": "Duraludon",
+      "nameJa": "ジュラルドン",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Metal"
+      ],
+      "dexId": [
+        884
+      ],
+      "hp": 130,
+      "illustrator": "Takeshi Nakamura"
+    },
+    {
+      "localId": "122",
+      "number": "122/193",
+      "name": "Archaludon ex",
+      "nameJa": "ブリジュラスex",
+      "category": "Pokemon",
+      "rarity": "Double rare",
+      "types": [
+        "Metal"
+      ],
+      "dexId": [
+        1018
+      ],
+      "hp": 300,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "localId": "123",
+      "number": "123/193",
+      "name": "Hop's Zacian ex",
+      "nameJa": "ホップのザシアンex",
+      "category": "Pokemon",
+      "rarity": "Double rare",
+      "types": [
+        "Metal"
+      ],
+      "dexId": [
+        888
+      ],
+      "hp": 230,
+      "illustrator": "PLANETA Mochizuki"
+    },
+    {
+      "localId": "124",
+      "number": "124/193",
+      "name": "Dratini",
+      "nameJa": "ミニリュウ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Dragon"
+      ],
+      "dexId": [
+        147
+      ],
+      "hp": 80,
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "localId": "125",
+      "number": "125/193",
+      "name": "Dragonair",
+      "nameJa": "ハクリュー",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Dragon"
+      ],
+      "dexId": [
+        148
+      ],
+      "hp": 100,
+      "illustrator": "Gemi"
+    },
+    {
+      "localId": "126",
+      "number": "126/193",
+      "name": "Mega Dragonite ex",
+      "nameJa": "メガカイリューex",
+      "category": "Pokemon",
+      "rarity": "Double rare",
+      "types": [
+        "Dragon"
+      ],
+      "dexId": [
+        149
+      ],
+      "hp": 370,
+      "illustrator": "aky CG Works"
+    },
+    {
+      "localId": "127",
+      "number": "127/193",
+      "name": "Rayquaza",
+      "nameJa": "レックウザ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Dragon"
+      ],
+      "dexId": [
+        384
+      ],
+      "hp": 120,
+      "illustrator": "nagimiso"
+    },
+    {
+      "localId": "128",
+      "number": "128/193",
+      "name": "N's Reshiram",
+      "nameJa": "Nのレシラム",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Dragon"
+      ],
+      "dexId": [
+        643
+      ],
+      "hp": 130,
+      "illustrator": "rika"
+    },
+    {
+      "localId": "129",
+      "number": "129/193",
+      "name": "N's Zekrom",
+      "nameJa": "Nのゼクロム",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Dragon"
+      ],
+      "dexId": [
+        644
+      ],
+      "hp": 130,
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "localId": "130",
+      "number": "130/193",
+      "name": "Noibat",
+      "nameJa": "オンバット",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Dragon"
+      ],
+      "dexId": [
+        714
+      ],
+      "hp": 70,
+      "illustrator": "Eri Kamei"
+    },
+    {
+      "localId": "131",
+      "number": "131/193",
+      "name": "Noivern",
+      "nameJa": "オンバーン",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Dragon"
+      ],
+      "dexId": [
+        715
+      ],
+      "hp": 120,
+      "illustrator": "Natsumi Miyanose"
+    },
+    {
+      "localId": "132",
+      "number": "132/193",
+      "name": "Dreepy",
+      "nameJa": "ドラメシヤ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Dragon"
+      ],
+      "dexId": [
+        885
+      ],
+      "hp": 70,
+      "illustrator": "Scav"
+    },
+    {
+      "localId": "133",
+      "number": "133/193",
+      "name": "Drakloak",
+      "nameJa": "ドロンチ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Dragon"
+      ],
+      "dexId": [
+        886
+      ],
+      "hp": 90,
+      "illustrator": "cochi8i"
+    },
+    {
+      "localId": "134",
+      "number": "134/193",
+      "name": "Dragapult ex",
+      "nameJa": "ドラパルトex",
+      "category": "Pokemon",
+      "rarity": "Double rare",
+      "types": [
+        "Dragon"
+      ],
+      "dexId": [
+        887
+      ],
+      "hp": 320,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "localId": "135",
+      "number": "135/193",
+      "name": "Tatsugiri",
+      "nameJa": "シャリタツ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Dragon"
+      ],
+      "dexId": [
+        978
+      ],
+      "hp": 70,
+      "illustrator": "Jerky"
+    },
+    {
+      "localId": "136",
+      "number": "136/193",
+      "name": "Hop's Snorlax",
+      "nameJa": "ホップのカビゴン",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Colorless"
+      ],
+      "dexId": [
+        143
+      ],
+      "hp": 150,
+      "illustrator": "OKACHEKE"
+    },
+    {
+      "localId": "137",
+      "number": "137/193",
+      "name": "Hoothoot",
+      "nameJa": "ホーホー",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Colorless"
+      ],
+      "dexId": [
+        163
+      ],
+      "hp": 70,
+      "illustrator": "Yukihiro Tada"
+    },
+    {
+      "localId": "138",
+      "number": "138/193",
+      "name": "Noctowl",
+      "nameJa": "ヨルノズク",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Colorless"
+      ],
+      "dexId": [
+        164
+      ],
+      "hp": 100,
+      "illustrator": "matazo"
+    },
+    {
+      "localId": "139",
+      "number": "139/193",
+      "name": "Fan Rotom",
+      "nameJa": "スピンロトム",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Colorless"
+      ],
+      "dexId": [
+        479
+      ],
+      "hp": 70,
+      "illustrator": "Toshinao Aoki"
+    },
+    {
+      "localId": "140",
+      "number": "140/193",
+      "name": "Bouffalant",
+      "nameJa": "バッフロン",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Colorless"
+      ],
+      "dexId": [
+        626
+      ],
+      "hp": 100,
+      "illustrator": "GOSSAN"
+    },
+    {
+      "localId": "141",
+      "number": "141/193",
+      "name": "Hop's Wooloo",
+      "nameJa": "ホップのウールー",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Colorless"
+      ],
+      "dexId": [
+        831
+      ],
+      "hp": 70,
+      "illustrator": "Tomomi Ozaki"
+    },
+    {
+      "localId": "142",
+      "number": "142/193",
+      "name": "Hop's Dubwool",
+      "nameJa": "ホップのバイウールー",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Colorless"
+      ],
+      "dexId": [
+        832
+      ],
+      "hp": 120,
+      "illustrator": "Ryota Murayama"
+    },
+    {
+      "localId": "143",
+      "number": "143/193",
+      "name": "Hop's Cramorant",
+      "nameJa": "ホップのウッウ",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Colorless"
+      ],
+      "dexId": [
+        845
+      ],
+      "hp": 110,
+      "illustrator": "Saboteri"
+    },
+    {
+      "localId": "144",
+      "number": "144/193",
+      "name": "Terapagos",
+      "nameJa": "テラパゴス",
+      "category": "Pokemon",
+      "rarity": "None",
+      "types": [
+        "Colorless"
+      ],
+      "dexId": [
+        1024
+      ],
+      "hp": 120,
+      "illustrator": "GIDORA"
+    },
+    {
+      "localId": "145",
+      "number": "145/193",
+      "name": "Terapagos ex",
+      "nameJa": "テラパゴスex",
+      "category": "Pokemon",
+      "rarity": "Double rare",
+      "types": [
+        "Colorless"
+      ],
+      "dexId": [
+        1024
+      ],
+      "hp": 230,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "localId": "146",
+      "number": "146/193",
+      "name": "N's PP Up",
+      "nameJa": "Nのポイントアップ",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Toyste Beach"
+    },
+    {
+      "localId": "147",
+      "number": "147/193",
+      "name": "Energy Recycler",
+      "nameJa": "エネルギーリサイクル",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Toyste Beach"
+    },
+    {
+      "localId": "148",
+      "number": "148/193",
+      "name": "Enhanced Hammer",
+      "nameJa": "改造ハンマー",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Eske Yoshinob"
+    },
+    {
+      "localId": "149",
+      "number": "149/193",
+      "name": "Glass Trumpet",
+      "nameJa": "ガラスのラッパ",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Toyste Beach"
+    },
+    {
+      "localId": "150",
+      "number": "150/193",
+      "name": "Sacred Ash",
+      "nameJa": "せいなるはい",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Eske Yoshinob"
+    },
+    {
+      "localId": "151",
+      "number": "151/193",
+      "name": "Tool Scrapper",
+      "nameJa": "ツールスクラッパー",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Studio Bora Inc."
+    },
+    {
+      "localId": "152",
+      "number": "152/193",
+      "name": "Tera Orb",
+      "nameJa": "テラスタルオーブ",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Ayaka Yoshida"
+    },
+    {
+      "localId": "153",
+      "number": "153/193",
+      "name": "Buddy-Buddy Poffin",
+      "nameJa": "なかよしポフィン",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "AYUMI ODASHIMA"
+    },
+    {
+      "localId": "154",
+      "number": "154/193",
+      "name": "Premium Power Pro",
+      "nameJa": "パワープロテイン",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Toyste Beach"
+    },
+    {
+      "localId": "155",
+      "number": "155/193",
+      "name": "Fighting Gong",
+      "nameJa": "ファイトゴング",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Toyste Beach"
+    },
+    {
+      "localId": "156",
+      "number": "156/193",
+      "name": "Hop's Bag",
+      "nameJa": "ホップのバッグ",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "AYUMI ODASHIMA"
+    },
+    {
+      "localId": "157",
+      "number": "157/193",
+      "name": "Bug Catching Set",
+      "nameJa": "むしとりセット",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "AYUMI ODASHIMA"
+    },
+    {
+      "localId": "158",
+      "number": "158/193",
+      "name": "Mega Signal",
+      "nameJa": "メガシグナル",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "inose yukie"
+    },
+    {
+      "localId": "159",
+      "number": "159/193",
+      "name": "Night Stretcher",
+      "nameJa": "夜のタンカ",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Toyste Beach"
+    },
+    {
+      "localId": "160",
+      "number": "160/193",
+      "name": "Team Rocket's Transceiver",
+      "nameJa": "ロケット団のレシーバー",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "inose yukie"
+    },
+    {
+      "localId": "161",
+      "number": "161/193",
+      "name": "Counter Gain",
+      "nameJa": "カウンターゲイン",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Toyste Beach"
+    },
+    {
+      "localId": "162",
+      "number": "162/193",
+      "name": "Cynthia's Power Weight",
+      "nameJa": "シロナのパワーウエイト",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Studio Bora Inc."
+    },
+    {
+      "localId": "163",
+      "number": "163/193",
+      "name": "Light Ball",
+      "nameJa": "でんきだま",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Studio Bora Inc."
+    },
+    {
+      "localId": "164",
+      "number": "164/193",
+      "name": "Thick Scale",
+      "nameJa": "ぶあついうろこ",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Toyste Beach"
+    },
+    {
+      "localId": "165",
+      "number": "165/193",
+      "name": "Air Balloon",
+      "nameJa": "ふうせん",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Studio Bora Inc."
+    },
+    {
+      "localId": "166",
+      "number": "166/193",
+      "name": "Brave Bangle",
+      "nameJa": "ブレイブバングル",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Toyste Beach"
+    },
+    {
+      "localId": "167",
+      "number": "167/193",
+      "name": "Hop's Choice Band",
+      "nameJa": "ホップのこだわりハチマキ",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Toyste Beach"
+    },
+    {
+      "localId": "168",
+      "number": "168/193",
+      "name": "Iris's Fighting Spirit",
+      "nameJa": "アイリスの闘志",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "yuu"
+    },
+    {
+      "localId": "169",
+      "number": "169/193",
+      "name": "Acerola's Mischief",
+      "nameJa": "アセロラのいたずら",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Yuu Nishida"
+    },
+    {
+      "localId": "170",
+      "number": "170/193",
+      "name": "Canari",
+      "nameJa": "カナリィ",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Naoki Saito"
+    },
+    {
+      "localId": "171",
+      "number": "171/193",
+      "name": "Surfer",
+      "nameJa": "サーファー",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Hideki Ishikawa"
+    },
+    {
+      "localId": "172",
+      "number": "172/193",
+      "name": "Hilda",
+      "nameJa": "トウコ",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "yuu"
+    },
+    {
+      "localId": "173",
+      "number": "173/193",
+      "name": "Anthea & Concordia",
+      "nameJa": "バーベナとヘレナ",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Sanosuke Sakuma"
+    },
+    {
+      "localId": "174",
+      "number": "174/193",
+      "name": "Ethan's Adventure",
+      "nameJa": "ヒビキの冒険",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Iori Suzuki"
+    },
+    {
+      "localId": "175",
+      "number": "175/193",
+      "name": "Lillie's Determination",
+      "nameJa": "リーリエの決心",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Atsushi Furusawa"
+    },
+    {
+      "localId": "176",
+      "number": "176/193",
+      "name": "Team Rocket's Ariana",
+      "nameJa": "ロケット団のアテナ",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "hncl"
+    },
+    {
+      "localId": "177",
+      "number": "177/193",
+      "name": "Team Rocket's Archer",
+      "nameJa": "ロケット団のアポロ",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Hideki Ishikawa"
+    },
+    {
+      "localId": "178",
+      "number": "178/193",
+      "name": "Team Rocket's Giovanni",
+      "nameJa": "ロケット団のサカキ",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "akagi"
+    },
+    {
+      "localId": "179",
+      "number": "179/193",
+      "name": "Team Rocket's Petrel",
+      "nameJa": "ロケット団のラムダ",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "GOSSAN"
+    },
+    {
+      "localId": "180",
+      "number": "180/193",
+      "name": "Team Rocket's Proton",
+      "nameJa": "ロケット団のランス",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Naoki Saito"
+    },
+    {
+      "localId": "181",
+      "number": "181/193",
+      "name": "N's Castle",
+      "nameJa": "Nの城",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "AYUMI ODASHIMA"
+    },
+    {
+      "localId": "182",
+      "number": "182/193",
+      "name": "Forest of Vitality",
+      "nameJa": "活力の森",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "AYUMI ODASHIMA"
+    },
+    {
+      "localId": "183",
+      "number": "183/193",
+      "name": "Gravity Mountain",
+      "nameJa": "グラビティーマウンテン",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "AYUMI ODASHIMA"
+    },
+    {
+      "localId": "184",
+      "number": "184/193",
+      "name": "Area Zero Underdepths",
+      "nameJa": "ゼロの大空洞",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "MARINA Chikazawa"
+    },
+    {
+      "localId": "185",
+      "number": "185/193",
+      "name": "Levincia",
+      "nameJa": "ハッコウシティ",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "MARINA Chikazawa"
+    },
+    {
+      "localId": "186",
+      "number": "186/193",
+      "name": "Postwick",
+      "nameJa": "ハロンタウン",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "AYUMI ODASHIMA"
+    },
+    {
+      "localId": "187",
+      "number": "187/193",
+      "name": "Mystery Garden",
+      "nameJa": "ミステリーガーデン",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "AYUMI ODASHIMA"
+    },
+    {
+      "localId": "188",
+      "number": "188/193",
+      "name": "Nighttime Mine",
+      "nameJa": "夜の鉱山",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Kenichi Yamaguchi"
+    },
+    {
+      "localId": "189",
+      "number": "189/193",
+      "name": "Team Rocket's Watchtower",
+      "nameJa": "ロケット団の監視塔",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "AYUMI ODASHIMA"
+    },
+    {
+      "localId": "190",
+      "number": "190/193",
+      "name": "Team Rocket's Factory",
+      "nameJa": "ロケット団のファクトリー",
+      "category": "Trainer",
+      "rarity": "None",
+      "types": [],
+      "dexId": [],
+      "illustrator": "imoniii"
+    },
+    {
+      "localId": "191",
+      "number": "191/193",
+      "name": "Ignition Energy",
+      "nameJa": "イグニッションエネルギー",
+      "category": "Energy",
+      "rarity": "None",
+      "types": [],
+      "dexId": []
+    },
+    {
+      "localId": "192",
+      "number": "192/193",
+      "name": "Prism Energy",
+      "nameJa": "プリズムエネルギー",
+      "category": "Energy",
+      "rarity": "None",
+      "types": [],
+      "dexId": []
+    },
+    {
+      "localId": "193",
+      "number": "193/193",
+      "name": "Team Rocket's Energy",
+      "nameJa": "ロケット団エネルギー",
+      "category": "Energy",
+      "rarity": "None",
+      "types": [],
+      "dexId": []
+    },
+    {
+      "localId": "194",
+      "number": "194/193",
+      "name": "Beautifly",
+      "nameJa": "アゲハント",
+      "category": "Pokemon",
+      "rarity": "Illustration rare",
+      "types": [
+        "Grass"
+      ],
+      "dexId": [
+        267
+      ],
+      "hp": 130,
+      "illustrator": "Mori Yuu"
+    },
+    {
+      "localId": "195",
+      "number": "195/193",
+      "name": "Dustox",
+      "nameJa": "ドクケイル",
+      "category": "Pokemon",
+      "rarity": "Illustration rare",
+      "types": [
+        "Grass"
+      ],
+      "dexId": [
+        269
+      ],
+      "hp": 140,
+      "illustrator": "IKEDA Saki"
+    },
+    {
+      "localId": "196",
+      "number": "196/193",
+      "name": "Budew",
+      "nameJa": "スボミー",
+      "category": "Pokemon",
+      "rarity": "Illustration rare",
+      "types": [
+        "Grass"
+      ],
+      "dexId": [
+        406
+      ],
+      "hp": 30,
+      "illustrator": "Yoko Hishida"
+    },
+    {
+      "localId": "197",
+      "number": "197/193",
+      "name": "Ethan's Magcargo",
+      "nameJa": "ヒビキのマグカルゴ",
+      "category": "Pokemon",
+      "rarity": "Illustration rare",
+      "types": [
+        "Fire"
+      ],
+      "dexId": [
+        219
+      ],
+      "hp": 130,
+      "illustrator": "Hideki Ishikawa"
+    },
+    {
+      "localId": "198",
+      "number": "198/193",
+      "name": "Numel",
+      "nameJa": "ドンメル",
+      "category": "Pokemon",
+      "rarity": "Illustration rare",
+      "types": [
+        "Fire"
+      ],
+      "dexId": [
+        322
+      ],
+      "hp": 80,
+      "illustrator": "Yoshimi Miyoshi"
+    },
+    {
+      "localId": "199",
+      "number": "199/193",
+      "name": "Psyduck",
+      "nameJa": "コダック",
+      "category": "Pokemon",
+      "rarity": "Illustration rare",
+      "types": [
+        "Water"
+      ],
+      "dexId": [
+        54
+      ],
+      "hp": 70,
+      "illustrator": "REND"
+    },
+    {
+      "localId": "200",
+      "number": "200/193",
+      "name": "Snorunt",
+      "nameJa": "ユキワラシ",
+      "category": "Pokemon",
+      "rarity": "Illustration rare",
+      "types": [
+        "Water"
+      ],
+      "dexId": [
+        361
+      ],
+      "hp": 70,
+      "illustrator": "June"
+    },
+    {
+      "localId": "201",
+      "number": "201/193",
+      "name": "Heliolisk",
+      "nameJa": "エレザード",
+      "category": "Pokemon",
+      "rarity": "Illustration rare",
+      "types": [
+        "Lightning"
+      ],
+      "dexId": [
+        695
+      ],
+      "hp": 120,
+      "illustrator": "Takeshi Nakamura"
+    },
+    {
+      "localId": "202",
+      "number": "202/193",
+      "name": "Misdreavus",
+      "nameJa": "ムウマ",
+      "category": "Pokemon",
+      "rarity": "Illustration rare",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        200
+      ],
+      "hp": 60,
+      "illustrator": "mashu"
+    },
+    {
+      "localId": "203",
+      "number": "203/193",
+      "name": "Togekiss",
+      "nameJa": "トゲキッス",
+      "category": "Pokemon",
+      "rarity": "Illustration rare",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        468
+      ],
+      "hp": 140,
+      "illustrator": "satoma"
+    },
+    {
+      "localId": "204",
+      "number": "204/193",
+      "name": "Hop's Trevenant",
+      "nameJa": "ホップのオーロット",
+      "category": "Pokemon",
+      "rarity": "Illustration rare",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        709
+      ],
+      "hp": 140,
+      "illustrator": "Tomowaka"
+    },
+    {
+      "localId": "205",
+      "number": "205/193",
+      "name": "Team Rocket's Mimikyu",
+      "nameJa": "ロケット団のミミッキュ",
+      "category": "Pokemon",
+      "rarity": "Illustration rare",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        778
+      ],
+      "hp": 60,
+      "illustrator": "GOSSAN"
+    },
+    {
+      "localId": "206",
+      "number": "206/193",
+      "name": "Team Rocket's Dugtrio",
+      "nameJa": "ロケット団のダグトリオ",
+      "category": "Pokemon",
+      "rarity": "Illustration rare",
+      "types": [
+        "Fighting"
+      ],
+      "dexId": [
+        51
+      ],
+      "hp": 100,
+      "illustrator": "Whisker"
+    },
+    {
+      "localId": "207",
+      "number": "207/193",
+      "name": "Medicham",
+      "nameJa": "チャーレム",
+      "category": "Pokemon",
+      "rarity": "Illustration rare",
+      "types": [
+        "Fighting"
+      ],
+      "dexId": [
+        308
+      ],
+      "hp": 120,
+      "illustrator": "KEIICHIRO ITO"
+    },
+    {
+      "localId": "208",
+      "number": "208/193",
+      "name": "Cynthia's Spiritomb",
+      "nameJa": "シロナのミカルゲ",
+      "category": "Pokemon",
+      "rarity": "Illustration rare",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        442
+      ],
+      "hp": 70,
+      "illustrator": "hncl"
+    },
+    {
+      "localId": "209",
+      "number": "209/193",
+      "name": "Galarian Obstagoon",
+      "nameJa": "ガラル タチフサグマ",
+      "category": "Pokemon",
+      "rarity": "Illustration rare",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        862
+      ],
+      "hp": 170,
+      "illustrator": "Krgc"
+    },
+    {
+      "localId": "210",
+      "number": "210/193",
+      "name": "N's Zekrom",
+      "nameJa": "Nのゼクロム",
+      "category": "Pokemon",
+      "rarity": "Illustration rare",
+      "types": [
+        "Dragon"
+      ],
+      "dexId": [
+        644
+      ],
+      "hp": 130,
+      "illustrator": "Bun Toujo"
+    },
+    {
+      "localId": "211",
+      "number": "211/193",
+      "name": "Dreepy",
+      "nameJa": "ドラメシヤ",
+      "category": "Pokemon",
+      "rarity": "Illustration rare",
+      "types": [
+        "Dragon"
+      ],
+      "dexId": [
+        885
+      ],
+      "hp": 70,
+      "illustrator": "Jerky"
+    },
+    {
+      "localId": "212",
+      "number": "212/193",
+      "name": "Drakloak",
+      "nameJa": "ドロンチ",
+      "category": "Pokemon",
+      "rarity": "Illustration rare",
+      "types": [
+        "Dragon"
+      ],
+      "dexId": [
+        886
+      ],
+      "hp": 90,
+      "illustrator": "Jerky"
+    },
+    {
+      "localId": "213",
+      "number": "213/193",
+      "name": "Fan Rotom",
+      "nameJa": "スピンロトム",
+      "category": "Pokemon",
+      "rarity": "Illustration rare",
+      "types": [
+        "Colorless"
+      ],
+      "dexId": [
+        479
+      ],
+      "hp": 70,
+      "illustrator": "Yukihiro Tada"
+    },
+    {
+      "localId": "214",
+      "number": "214/193",
+      "name": "N's PP Up",
+      "nameJa": "Nのポイントアップ",
+      "category": "Trainer",
+      "rarity": "Ultra Rare",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Toyste Beach"
+    },
+    {
+      "localId": "215",
+      "number": "215/193",
+      "name": "Glass Trumpet",
+      "nameJa": "ガラスのラッパ",
+      "category": "Trainer",
+      "rarity": "Ultra Rare",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Toyste Beach"
+    },
+    {
+      "localId": "216",
+      "number": "216/193",
+      "name": "Ultra Ball",
+      "nameJa": "ハイパーボール",
+      "category": "Trainer",
+      "rarity": "Ultra Rare",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Studio Bora Inc."
+    },
+    {
+      "localId": "217",
+      "number": "217/193",
+      "name": "Team Rocket's Transceiver",
+      "nameJa": "ロケット団のレシーバー",
+      "category": "Trainer",
+      "rarity": "Ultra Rare",
+      "types": [],
+      "dexId": [],
+      "illustrator": "inose yukie"
+    },
+    {
+      "localId": "218",
+      "number": "218/193",
+      "name": "Counter Gain",
+      "nameJa": "カウンターゲイン",
+      "category": "Trainer",
+      "rarity": "Ultra Rare",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Toyste Beach"
+    },
+    {
+      "localId": "219",
+      "number": "219/193",
+      "name": "Canari",
+      "nameJa": "カナリィ",
+      "category": "Trainer",
+      "rarity": "Ultra Rare",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Naoki Saito"
+    },
+    {
+      "localId": "220",
+      "number": "220/193",
+      "name": "Black Belt's Training",
+      "nameJa": "からておうの稽古",
+      "category": "Trainer",
+      "rarity": "Ultra Rare",
+      "types": [],
+      "dexId": [],
+      "illustrator": "GOSSAN"
+    },
+    {
+      "localId": "221",
+      "number": "221/193",
+      "name": "Anthea & Concordia",
+      "nameJa": "バーベナとヘレナ",
+      "category": "Trainer",
+      "rarity": "Ultra Rare",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Sanosuke Sakuma"
+    },
+    {
+      "localId": "222",
+      "number": "222/193",
+      "name": "Jamming Tower",
+      "nameJa": "ジャミングタワー",
+      "category": "Trainer",
+      "rarity": "Ultra Rare",
+      "types": [],
+      "dexId": [],
+      "illustrator": "AYUMI ODASHIMA"
+    },
+    {
+      "localId": "223",
+      "number": "223/193",
+      "name": "Mega Charizard X ex",
+      "nameJa": "メガリザードンXex",
+      "category": "Pokemon",
+      "rarity": "Ultra Rare",
+      "types": [
+        "Fire"
+      ],
+      "dexId": [
+        6
+      ],
+      "hp": 360,
+      "illustrator": "Saboteri"
+    },
+    {
+      "localId": "224",
+      "number": "224/193",
+      "name": "Mega Froslass ex",
+      "nameJa": "メガユキメノコex",
+      "category": "Pokemon",
+      "rarity": "Ultra Rare",
+      "types": [
+        "Water"
+      ],
+      "dexId": [
+        478
+      ],
+      "hp": 310,
+      "illustrator": "Saboteri"
+    },
+    {
+      "localId": "225",
+      "number": "225/193",
+      "name": "Mega Eelektross ex",
+      "nameJa": "メガシビルドンex",
+      "category": "Pokemon",
+      "rarity": "Ultra Rare",
+      "types": [
+        "Lightning"
+      ],
+      "dexId": [
+        604
+      ],
+      "hp": 350,
+      "illustrator": "DOM"
+    },
+    {
+      "localId": "226",
+      "number": "226/193",
+      "name": "Mega Gardevoir ex",
+      "nameJa": "メガサーナイトex",
+      "category": "Pokemon",
+      "rarity": "Ultra Rare",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        282
+      ],
+      "hp": 360,
+      "illustrator": "Saboteri"
+    },
+    {
+      "localId": "227",
+      "number": "227/193",
+      "name": "Mega Diancie ex",
+      "nameJa": "メガディアンシーex",
+      "category": "Pokemon",
+      "rarity": "Ultra Rare",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        719
+      ],
+      "hp": 270,
+      "illustrator": "DOM"
+    },
+    {
+      "localId": "228",
+      "number": "228/193",
+      "name": "Mega Lucario ex",
+      "nameJa": "メガルカリオex",
+      "category": "Pokemon",
+      "rarity": "Ultra Rare",
+      "types": [
+        "Fighting"
+      ],
+      "dexId": [
+        448
+      ],
+      "hp": 340,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "localId": "229",
+      "number": "229/193",
+      "name": "Mega Hawlucha ex",
+      "nameJa": "メガルチャブルex",
+      "category": "Pokemon",
+      "rarity": "Ultra Rare",
+      "types": [
+        "Fighting"
+      ],
+      "dexId": [
+        701
+      ],
+      "hp": 250,
+      "illustrator": "Taiga Kasai"
+    },
+    {
+      "localId": "230",
+      "number": "230/193",
+      "name": "Mega Gengar ex",
+      "nameJa": "メガゲンガーex",
+      "category": "Pokemon",
+      "rarity": "Ultra Rare",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        94
+      ],
+      "hp": 350,
+      "illustrator": "Taiga Kasai"
+    },
+    {
+      "localId": "231",
+      "number": "231/193",
+      "name": "Mega Scrafty ex",
+      "nameJa": "メガズルズキンex",
+      "category": "Pokemon",
+      "rarity": "Ultra Rare",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        560
+      ],
+      "hp": 330,
+      "illustrator": "Taiga Kasai"
+    },
+    {
+      "localId": "232",
+      "number": "232/193",
+      "name": "Mega Dragonite ex",
+      "nameJa": "メガカイリューex",
+      "category": "Pokemon",
+      "rarity": "Ultra Rare",
+      "types": [
+        "Dragon"
+      ],
+      "dexId": [
+        149
+      ],
+      "hp": 370,
+      "illustrator": "DOM"
+    },
+    {
+      "localId": "233",
+      "number": "233/193",
+      "name": "Mega Froslass ex",
+      "nameJa": "メガユキメノコex",
+      "category": "Pokemon",
+      "rarity": "Special illustration rare",
+      "types": [
+        "Water"
+      ],
+      "dexId": [
+        478
+      ],
+      "hp": 310,
+      "illustrator": "Teeziro"
+    },
+    {
+      "localId": "234",
+      "number": "234/193",
+      "name": "Pikachu ex",
+      "nameJa": "ピカチュウex",
+      "category": "Pokemon",
+      "rarity": "Special illustration rare",
+      "types": [
+        "Lightning"
+      ],
+      "dexId": [
+        25
+      ],
+      "hp": 200,
+      "illustrator": "James Turner"
+    },
+    {
+      "localId": "235",
+      "number": "235/193",
+      "name": "Mega Eelektross ex",
+      "nameJa": "メガシビルドンex",
+      "category": "Pokemon",
+      "rarity": "Special illustration rare",
+      "types": [
+        "Lightning"
+      ],
+      "dexId": [
+        604
+      ],
+      "hp": 350,
+      "illustrator": "akagi"
+    },
+    {
+      "localId": "236",
+      "number": "236/193",
+      "name": "Iono's Bellibolt ex",
+      "nameJa": "ナンジャモのハラバリーex",
+      "category": "Pokemon",
+      "rarity": "Special illustration rare",
+      "types": [
+        "Lightning"
+      ],
+      "dexId": [
+        939
+      ],
+      "hp": 280,
+      "illustrator": "Akira Komayama"
+    },
+    {
+      "localId": "237",
+      "number": "237/193",
+      "name": "Team Rocket's Mewtwo ex",
+      "nameJa": "ロケット団のミュウツーex",
+      "category": "Pokemon",
+      "rarity": "Special illustration rare",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        150
+      ],
+      "hp": 280,
+      "illustrator": "Mitsuhiro Arita"
+    },
+    {
+      "localId": "238",
+      "number": "238/193",
+      "name": "Mega Diancie ex",
+      "nameJa": "メガディアンシーex",
+      "category": "Pokemon",
+      "rarity": "Special illustration rare",
+      "types": [
+        "Psychic"
+      ],
+      "dexId": [
+        719
+      ],
+      "hp": 270,
+      "illustrator": "Narano"
+    },
+    {
+      "localId": "239",
+      "number": "239/193",
+      "name": "Mega Hawlucha ex",
+      "nameJa": "メガルチャブルex",
+      "category": "Pokemon",
+      "rarity": "Special illustration rare",
+      "types": [
+        "Fighting"
+      ],
+      "dexId": [
+        701
+      ],
+      "hp": 250,
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "localId": "240",
+      "number": "240/193",
+      "name": "Mega Gengar ex",
+      "nameJa": "メガゲンガーex",
+      "category": "Pokemon",
+      "rarity": "Special illustration rare",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        94
+      ],
+      "hp": 350,
+      "illustrator": "danciao"
+    },
+    {
+      "localId": "241",
+      "number": "241/193",
+      "name": "Mega Scrafty ex",
+      "nameJa": "メガズルズキンex",
+      "category": "Pokemon",
+      "rarity": "Special illustration rare",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        560
+      ],
+      "hp": 330,
+      "illustrator": "nagimiso"
+    },
+    {
+      "localId": "242",
+      "number": "242/193",
+      "name": "N's Zoroark ex",
+      "nameJa": "Nのゾロアークex",
+      "category": "Pokemon",
+      "rarity": "Special illustration rare",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        571
+      ],
+      "hp": 280,
+      "illustrator": "Raita Kazama"
+    },
+    {
+      "localId": "243",
+      "number": "243/193",
+      "name": "Marnie's Grimmsnarl ex",
+      "nameJa": "マリィのオーロンゲex",
+      "category": "Pokemon",
+      "rarity": "Special illustration rare",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        861
+      ],
+      "hp": 320,
+      "illustrator": "Ligton"
+    },
+    {
+      "localId": "244",
+      "number": "244/193",
+      "name": "Fezandipiti ex",
+      "nameJa": "キチキギスex",
+      "category": "Pokemon",
+      "rarity": "Special illustration rare",
+      "types": [
+        "Darkness"
+      ],
+      "dexId": [
+        1016
+      ],
+      "hp": 210,
+      "illustrator": "SIE NANAHARA"
+    },
+    {
+      "localId": "245",
+      "number": "245/193",
+      "name": "Steven's Metagross ex",
+      "nameJa": "ダイゴのメタグロスex",
+      "category": "Pokemon",
+      "rarity": "Special illustration rare",
+      "types": [
+        "Metal"
+      ],
+      "dexId": [
+        376
+      ],
+      "hp": 340,
+      "illustrator": "chibi"
+    },
+    {
+      "localId": "246",
+      "number": "246/193",
+      "name": "Mega Dragonite ex",
+      "nameJa": "メガカイリューex",
+      "category": "Pokemon",
+      "rarity": "Special illustration rare",
+      "types": [
+        "Dragon"
+      ],
+      "dexId": [
+        149
+      ],
+      "hp": 370,
+      "illustrator": "DOM"
+    },
+    {
+      "localId": "247",
+      "number": "247/193",
+      "name": "Iris's Fighting Spirit",
+      "nameJa": "アイリスの闘志",
+      "category": "Trainer",
+      "rarity": "Special illustration rare",
+      "types": [],
+      "dexId": [],
+      "illustrator": "Kuroimori"
+    },
+    {
+      "localId": "248",
+      "number": "248/193",
+      "name": "Canari",
+      "nameJa": "カナリィ",
+      "category": "Trainer",
+      "rarity": "Special illustration rare",
+      "types": [],
+      "dexId": [],
+      "illustrator": "kantaro"
+    },
+    {
+      "localId": "249",
+      "number": "249/193",
+      "name": "Surfer",
+      "nameJa": "サーファー",
+      "category": "Trainer",
+      "rarity": "Special illustration rare",
+      "types": [],
+      "dexId": [],
+      "illustrator": "OKUBO"
+    },
+    {
+      "localId": "250",
+      "number": "250/193",
+      "name": "Mega Dragonite ex",
+      "nameJa": "メガカイリューex",
+      "category": "Pokemon",
+      "rarity": "Mega Hyper Rare",
+      "types": [
+        "Dragon"
+      ],
+      "dexId": [
+        149
+      ],
+      "hp": 370,
+      "illustrator": "aky CG Works"
+    }
+  ]
+}

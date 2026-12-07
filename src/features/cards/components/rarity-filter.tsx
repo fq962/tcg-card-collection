@@ -1,7 +1,6 @@
 "use client";
 
-import type { RarityCode } from "../types";
-import { RARITY_NAME } from "../utils/rarity";
+import { RARITY_NAME, type RarityFilterKey } from "../utils/rarity";
 import { nameEffect } from "../utils/rarity-style";
 
 const chip =
@@ -16,12 +15,12 @@ export function RarityFilter({
   selected,
   onChange,
 }: {
-  options: { rarity: RarityCode; count: number }[];
+  options: { rarity: RarityFilterKey; count: number }[];
   total: number;
-  selected: ReadonlySet<RarityCode>;
-  onChange: (next: Set<RarityCode>) => void;
+  selected: ReadonlySet<RarityFilterKey>;
+  onChange: (next: Set<RarityFilterKey>) => void;
 }) {
-  const toggle = (rarity: RarityCode) => {
+  const toggle = (rarity: RarityFilterKey) => {
     const next = new Set(selected);
     if (next.has(rarity)) next.delete(rarity);
     else next.add(rarity);
@@ -54,12 +53,12 @@ export function RarityFilter({
             aria-pressed={active}
             title={RARITY_NAME[rarity]}
             onClick={() => toggle(rarity)}
-            data-effect={nameEffect(rarity)}
+            data-effect={rarity === "none" ? "plain" : nameEffect(rarity)}
             className={`rarity-chip ${chip} ${
               active ? "bg-foreground/10" : "border-foreground/15 hover:border-foreground/40"
             }`}
           >
-            {rarity} <span className="opacity-60">{count}</span>
+            {rarity === "none" ? "Sin rareza" : rarity} <span className="opacity-60">{count}</span>
           </button>
         );
       })}
